@@ -3,7 +3,7 @@
  * Plugin Name:       SciFlow WP
  * Plugin URI:        https://github.com/guisfons/SciFlow-WP
  * Description:       Submissão, avaliação por pares, ranking, pôsteres, certificados e anais para eventos científicos.
- * Version:           1.2.2
+ * Version:           1.3.1
  * Author:            Doppio
  * License:           MIT
  * License URI:       https://opensource.org/licenses/MIT
@@ -19,7 +19,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('SCIFLOW_VERSION', '1.2.2');
+define('SCIFLOW_VERSION', '1.3.1');
 define('SCIFLOW_FILE', __FILE__);
 define('SCIFLOW_PATH', plugin_dir_path(__FILE__));
 define('SCIFLOW_URL', plugin_dir_url(__FILE__));
@@ -107,6 +107,8 @@ add_action('wp_initialize_site', function ($site) {
 // Security hooks must run in every context (front, admin, REST, AJAX).
 SciFlow_Security::init();
 SciFlow_Branding::init();
+SciFlow_Profile::init();
+SciFlow_I18n::init();
 add_action('wp_roles_init', array('SciFlow_Roles', 'localize_role_names'));
 
 /**

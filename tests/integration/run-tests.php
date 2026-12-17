@@ -323,7 +323,7 @@ $types = SciFlow_Certificates::types();
 $t->ok(array_slice(array_keys($types), 0, 2) === array('participacao', 'poster') && isset($types['palestrante']) && !isset($types['Pasta Invalida']), 'tipos vêm das subpastas, na ordem do evento, ignorando nomes inválidos');
 $found = SciFlow_Certificates::find_certificates($cert_mail);
 $t->ok(4 === count($found), 'encontra os 4 certificados da pessoa em todos os tipos (' . count($found) . ')');
-$t->ok(array('Participação', 'Pôster 1', 'Pôster 2', 'Palestrante') === wp_list_pluck($found, 'label'), 'rótulos numerados quando há mais de um do mesmo tipo');
+$t->ok(array('Participação', 'Apresentação de Pôster 1', 'Apresentação de Pôster 2', 'Palestrante') === wp_list_pluck($found, 'label'), 'rótulos numerados quando há mais de um do mesmo tipo');
 $t->ok(!in_array('palestrante/outro-' . $cert_mail . '.pdf', wp_list_pluck($found, 'key'), true), 'arquivo de outro e-mail com o mesmo final não é incluído');
 $t->ok($cert_files[0] === SciFlow_Certificates::find_certificate_file($cert_mail), 'find_certificate_file() continua devolvendo o de participação');
 $t->ok(array() === SciFlow_Certificates::find_certificates('../../wp-config.php'), 'entrada que não é e-mail não encontra nada');
@@ -333,7 +333,7 @@ update_user_meta($cert_user, 'billing_email', strtoupper($cert_mail));
 wp_set_current_user($cert_user);
 $t->ok(4 === count(SciFlow_Certificates::find_certificates(SciFlow_Certificates::current_user_emails())), 'usuário logado vê os certificados do e-mail de cobrança');
 $html = SciFlow_Certificates::render_shortcode();
-$t->ok(4 === substr_count($html, 'name="sciflow_cert_key"') && false !== strpos($html, 'Pôster 2'), 'página lista um botão por certificado');
+$t->ok(4 === substr_count($html, 'name="sciflow_cert_key"') && false !== strpos($html, 'Apresentação de Pôster 2'), 'página lista um botão por certificado');
 $t->ok(false === strpos($html, $cert_base), 'caminho no servidor não aparece na página');
 if (class_exists('WooCommerce') && wc_get_page_id('myaccount') > 0) {
     $t->ok(isset(WC()->query->get_query_vars()['certificados']) && isset(wc_get_account_menu_items()['certificados']), 'aba "Certificados" registrada na área do participante (Minha conta)');

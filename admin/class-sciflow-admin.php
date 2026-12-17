@@ -236,6 +236,7 @@ class SciFlow_Admin
                 <a href="#tab-inscricao" class="nav-tab"><?php esc_html_e('Inscrição', 'sciflow-wp'); ?></a>
                 <a href="#tab-prazos" class="nav-tab"><?php esc_html_e('Prazos', 'sciflow-wp'); ?></a>
                 <a href="#tab-pagamento" class="nav-tab"><?php esc_html_e('Pagamento', 'sciflow-wp'); ?></a>
+                <a href="#tab-submissao" class="nav-tab"><?php esc_html_e('Submissão e idiomas', 'sciflow-wp'); ?></a>
                 <span class="sf-nav-group"><?php esc_html_e('Comunicação', 'sciflow-wp'); ?></span>
                 <a href="#tab-email" class="nav-tab"><?php esc_html_e('E-mail', 'sciflow-wp'); ?></a>
                 <a href="#tab-notificacoes" class="nav-tab"><?php esc_html_e('Notificações', 'sciflow-wp'); ?></a>

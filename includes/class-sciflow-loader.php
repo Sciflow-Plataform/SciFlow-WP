@@ -34,6 +34,9 @@ class SciFlow_Loader
     private $redirection;
     private $templates;
     private $certificates;
+    private $abstracts;
+    private $editor_actions;
+    private $account;
 
     /**
      * Instantiate all modules and register hooks.
@@ -62,6 +65,12 @@ class SciFlow_Loader
         $this->submission = new SciFlow_Submission($this->status_manager, $this->email, $this->woocommerce);
         $this->review = new SciFlow_Review($this->status_manager, $this->email);
         $this->editorial = new SciFlow_Editorial($this->status_manager, $this->email);
+
+        // Structured abstracts, editorial panel actions and front-end account (1.3.0).
+        $this->abstracts = new SciFlow_Abstract_Submission($this->status_manager, $this->email);
+        $this->editor_actions = new SciFlow_Editor_Actions();
+        $this->account = new SciFlow_Account();
+        new SciFlow_Account_Approval();
 
         // Ranking.
         $this->ranking = new SciFlow_Ranking();
@@ -169,6 +178,70 @@ class SciFlow_Loader
             '1.14.16',
             true
         );
+
+        // Structured abstract form and workflow panels (enqueued by the templates that use them).
+        wp_register_style('sciflow-abstract', SCIFLOW_URL . 'public/css/sciflow-abstract.css', array('sciflow-brand'), SCIFLOW_VERSION);
+        wp_register_script('sciflow-abstract', SCIFLOW_URL . 'public/js/sciflow-abstract.js', array('jquery'), SCIFLOW_VERSION, true);
+        wp_localize_script('sciflow-abstract', 'sciflowAbstract', array(
+            'ajax_url' => admin_url('admin-ajax.php'),
+            'nonce'    => wp_create_nonce('sciflow_nonce'),
+            'locale'   => str_replace('_', '-', determine_locale()),
+            'strings'  => array(
+                'first_author'     => __('Autor principal', 'sciflow-wp'),
+                /* translators: %d: author position */
+                'author_n'         => __('Autor %d', 'sciflow-wp'),
+                /* translators: 1: authors, 2: max */
+                'authors_count'    => __('%1$d de %2$d autores', 'sciflow-wp'),
+                /* translators: %s: characters */
+                'short'            => __('Faltam %s caracteres', 'sciflow-wp'),
+                /* translators: %s: characters */
+                'over'             => __('Excedeu em %s caracteres', 'sciflow-wp'),
+                'ok'               => __('Dentro do limite', 'sciflow-wp'),
+                'select_italic'    => __('Selecione o texto que deve ficar em itálico.', 'sciflow-wp'),
+                'saving'           => __('Enviando...', 'sciflow-wp'),
+                'error'            => __('Não foi possível salvar.', 'sciflow-wp'),
+                'connection'       => __('Erro de conexão. Tente novamente.', 'sciflow-wp'),
+                'fix_fields'       => __('Revise os campos indicados:', 'sciflow-wp'),
+                'err_language'     => __('Selecione o idioma do resumo.', 'sciflow-wp'),
+                'err_area'         => __('Selecione a área temática.', 'sciflow-wp'),
+                'err_modality'     => __('Indique a modalidade de apresentação preferida.', 'sciflow-wp'),
+                'err_title'        => __('Informe o título.', 'sciflow-wp'),
+                /* translators: %d: maximum characters */
+                'err_title_max'    => __('O título deve ter no máximo %d caracteres.', 'sciflow-wp'),
+                /* translators: %s: author label */
+                'err_author'       => __('%s: preencha nome, e-mail válido (sem repetir), afiliação institucional e país.', 'sciflow-wp'),
+                /* translators: %s: section name */
+                'err_section'      => __('Preencha a seção "%s".', 'sciflow-wp'),
+                /* translators: 1: min, 2: max, 3: current */
+                'err_total'        => __('O resumo (introdução + metodologia + resultados + conclusões) deve ter entre %1$s e %2$s caracteres com espaços. Atual: %3$s.', 'sciflow-wp'),
+                'err_keywords'     => __('Informe de 3 a 5 palavras-chave.', 'sciflow-wp'),
+                'err_keywords_dup' => __('As palavras-chave não podem se repetir.', 'sciflow-wp'),
+                'err_consent'      => __('É preciso aceitar os termos de submissão.', 'sciflow-wp'),
+                'language'         => __('Idioma', 'sciflow-wp'),
+                'area'             => __('Área temática', 'sciflow-wp'),
+                'modality'         => __('Modalidade preferida', 'sciflow-wp'),
+                'presenter'        => __('Apresentador', 'sciflow-wp'),
+                'keywords'         => __('Palavras-chave', 'sciflow-wp'),
+                /* translators: %s: characters */
+                'chars_total'      => __('Total do resumo: %s caracteres com espaços.', 'sciflow-wp'),
+            ),
+        ));
+
+        wp_register_script('sciflow-workflow', SCIFLOW_URL . 'public/js/sciflow-workflow.js', array('jquery'), SCIFLOW_VERSION, true);
+        wp_localize_script('sciflow-workflow', 'sciflowWorkflow', array(
+            'ajax_url' => admin_url('admin-ajax.php'),
+            'nonce'    => wp_create_nonce('sciflow_nonce'),
+            'account_nonce' => wp_create_nonce(SciFlow_Account::NONCE),
+            'strings'  => array(
+                'saving'       => __('Salvando...', 'sciflow-wp'),
+                'connection'   => __('Erro de conexão. Tente novamente.', 'sciflow-wp'),
+                'confirm'      => __('Confirma esta ação?', 'sciflow-wp'),
+                'confirm_decision' => __('Confirma a decisão? O autor será notificado por e-mail.', 'sciflow-wp'),
+                'confirm_delete'   => __('Excluir este rascunho? Esta ação não pode ser desfeita.', 'sciflow-wp'),
+                'pick_reviewer'    => __('Selecione um revisor.', 'sciflow-wp'),
+                'language_warning' => __('Atenção: este revisor não indicou o idioma do resumo. Deseja designá-lo mesmo assim?', 'sciflow-wp'),
+            ),
+        ));
 
         wp_localize_script('sciflow-public', 'sciflow_ajax', array(
             'ajax_url' => admin_url('admin-ajax.php'),

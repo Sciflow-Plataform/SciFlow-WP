@@ -312,7 +312,9 @@ class SciFlow_Ajax_Handler
         $data = array(
             'scores' => $sanitized_scores,
             'decision' => sanitize_text_field($_POST['decision'] ?? ''),
-            'notes' => wp_kses_post($_POST['notes'] ?? ''),
+            'notes' => wp_kses_post(wp_unslash($_POST['notes'] ?? '')),
+            'modality' => sanitize_key($_POST['modality'] ?? ''),
+            'confidential' => wp_kses_post(wp_unslash($_POST['confidential'] ?? '')),
         );
 
         $result = $this->review->submit_review($post_id, $data);
@@ -352,9 +354,11 @@ class SciFlow_Ajax_Handler
 
         $post_id = absint($_POST['post_id'] ?? 0);
         $decision = sanitize_text_field($_POST['decision'] ?? '');
-        $notes = wp_kses_post($_POST['notes'] ?? '');
+        $notes = wp_kses_post(wp_unslash($_POST['notes'] ?? ''));
 
-        $result = $this->editorial->make_decision($post_id, $decision, $notes);
+        $result = $this->editorial->make_decision($post_id, $decision, $notes, array(
+            'modality' => sanitize_key($_POST['modality'] ?? ''),
+        ));
 
         if (is_wp_error($result)) {
             wp_send_json_error(array('message' => $result->get_error_message()));

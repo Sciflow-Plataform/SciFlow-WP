@@ -1,0 +1,1747 @@
+# SciFlow WP 1.3.0 — English
+# Edite com o Poedit (gera o .mo ao salvar).
+msgid ""
+msgstr ""
+"Project-Id-Version: SciFlow WP 1.3.0\n"
+"POT-Creation-Date: 2026-11-03 03:43+0000\n"
+"PO-Revision-Date: 2026-11-03 03:43+0000\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: sciflow-wp\n"
+
+#: class-sciflow-profile.php:49 class-sciflow-account-approval.php:248 class-sciflow-account-approval.php:271 class-sciflow-account-approval.php:290
+msgid "Permissão insuficiente."
+msgstr "Insufficient permission."
+
+#: class-sciflow-profile.php:103
+msgid "Introdução"
+msgstr "Introduction"
+
+#: class-sciflow-profile.php:104
+msgid "Metodologia"
+msgstr "Methodology"
+
+#: class-sciflow-profile.php:105
+msgid "Resultados"
+msgstr "Results"
+
+#: class-sciflow-profile.php:106
+msgid "Conclusões"
+msgstr "Conclusions"
+
+#: class-sciflow-profile.php:251
+msgid "Apresentação oral curta (15 min de exposição + 5 min de perguntas)"
+msgstr "Short oral presentation (15 min talk + 5 min questions)"
+
+#: class-sciflow-profile.php:252
+msgid "Pôster (90 × 120 cm, vertical)"
+msgstr "Poster (90 × 120 cm, portrait)"
+
+#: class-sciflow-profile.php:262
+msgid "Oral"
+msgstr "Oral"
+
+#: class-sciflow-profile.php:263
+msgid "Pôster"
+msgstr "Poster"
+
+#: class-sciflow-profile.php:276
+msgid "Português"
+msgstr "Portuguese"
+
+#: class-sciflow-profile.php:277
+msgid "Espanhol"
+msgstr "Spanish"
+
+#: class-sciflow-profile.php:278
+msgid "Inglês"
+msgstr "English"
+
+#: class-sciflow-profile.php:394 class-sciflow-status-manager.php:31
+msgid "Submetido"
+msgstr "Submitted"
+
+#: class-sciflow-profile.php:395
+msgid "Em avaliação"
+msgstr "Under review"
+
+#: class-sciflow-profile.php:396
+msgid "Aguardando validação da editora"
+msgstr "Awaiting editor validation"
+
+#: class-sciflow-profile.php:397
+msgid "Aceito com correções (com o autor)"
+msgstr "Accepted with corrections (with the author)"
+
+#: class-sciflow-profile.php:398
+msgid "Correções enviadas (aprovação final)"
+msgstr "Corrections submitted (final approval)"
+
+#: class-sciflow-profile.php:399 class-sciflow-profile.php:400 class-sciflow-editor-actions.php:280 class-sciflow-email.php:506
+msgid "Aceito"
+msgstr "Accepted"
+
+#: class-sciflow-profile.php:401 class-sciflow-editor-actions.php:282 class-sciflow-email.php:507
+msgid "Rejeitado"
+msgstr "Rejected"
+
+#: class-sciflow-account.php:78
+msgid "Você já está conectado."
+msgstr "You are already signed in."
+
+#: class-sciflow-account.php:89 class-sciflow-account.php:130 class-sciflow-account.php:231 class-sciflow-account-approval.php:245
+msgid "Sessão expirada. Recarregue a página."
+msgstr "Session expired. Reload the page."
+
+#: class-sciflow-account.php:92 class-sciflow-account.php:140
+msgid "Muitas tentativas. Aguarde alguns minutos e tente novamente."
+msgstr "Too many attempts. Wait a few minutes and try again."
+
+#: class-sciflow-account.php:98
+msgid "Informe e-mail e senha."
+msgstr "Enter your email and password."
+
+#: class-sciflow-account.php:115
+msgid "E-mail ou senha incorretos."
+msgstr "Incorrect email or password."
+
+#: class-sciflow-account.php:119
+msgid "Conectado. Redirecionando..."
+msgstr "Signed in. Redirecting..."
+
+#: class-sciflow-account.php:133
+msgid "O cadastro está desativado."
+msgstr "Sign-up is disabled."
+
+#: class-sciflow-account.php:137
+msgid "Não foi possível concluir o cadastro."
+msgstr "Sign-up could not be completed."
+
+#: class-sciflow-account.php:150
+msgid "Preencha todos os campos obrigatórios."
+msgstr "Fill in all required fields."
+
+#: class-sciflow-account.php:153
+msgid "Informe um e-mail válido."
+msgstr "Enter a valid email address."
+
+#: class-sciflow-account.php:156
+msgid "Já existe uma conta com este e-mail. Use \"Entrar\" ou recupere a senha."
+msgstr "An account with this email already exists. Use \"Sign in\" or reset your password."
+
+#: class-sciflow-account.php:159
+msgid "A senha deve ter pelo menos 8 caracteres."
+msgstr "The password must have at least 8 characters."
+
+#: class-sciflow-account.php:162
+msgid "É preciso aceitar a política de privacidade."
+msgstr "You must accept the privacy policy."
+
+#: class-sciflow-account.php:214
+msgid "Conta criada! A organização vai confirmar sua associação e você receberá um e-mail quando o envio for liberado."
+msgstr "Account created! The organisers will confirm your membership and you will get an email when submission is enabled."
+
+#: class-sciflow-account.php:220
+msgid "Conta criada! Redirecionando..."
+msgstr "Account created! Redirecting..."
+
+#: class-sciflow-account.php:235 class-sciflow-editor-actions.php:33 class-sciflow-abstract-submission.php:384 class-sciflow-ajax-handler.php:78
+msgid "Você precisa estar logado."
+msgstr "You must be signed in."
+
+#: class-sciflow-account.php:246
+msgid "Perfil atualizado."
+msgstr "Profile updated."
+
+#: class-sciflow-account-approval.php:60
+msgid "Aguardando aprovação"
+msgstr "Awaiting approval"
+
+#: class-sciflow-account-approval.php:61 class-sciflow-email.php:506
+msgid "Aprovado"
+msgstr "Approved"
+
+#: class-sciflow-account-approval.php:62
+msgid "Não aprovado"
+msgstr "Not approved"
+
+#: class-sciflow-account-approval.php:90
+msgid "Seu cadastro não foi aprovado para submeter resumos. Se você é associado ativo, fale com a organização."
+msgstr "Your account was not approved to submit abstracts. If you are an active member, contact the organisers."
+
+#: class-sciflow-account-approval.php:92
+msgid "Seu cadastro está aguardando aprovação. A submissão é exclusiva para associados ativos; você receberá um e-mail assim que o envio for liberado."
+msgstr "Your account is awaiting approval. Submission is open to active members only; you will get an email as soon as it is enabled."
+
+#: class-sciflow-account-approval.php:183 class-sciflow-editorial.php:41
+msgid "Usuário não encontrado."
+msgstr "User not found."
+
+#: class-sciflow-account-approval.php:186 class-sciflow-editorial.php:119 class-sciflow-editorial.php:177
+msgid "Decisão inválida."
+msgstr "Invalid decision."
+
+#: class-sciflow-account-approval.php:190
+msgid "Esta conta não passa por aprovação."
+msgstr "This account does not go through approval."
+
+#: class-sciflow-account-approval.php:260 class-sciflow-account-approval.php:329
+msgid "Cadastro aprovado. A pessoa foi avisada por e-mail."
+msgstr "Account approved. The person was notified by email."
+
+#: class-sciflow-account-approval.php:261 class-sciflow-account-approval.php:329
+msgid "Cadastro recusado. A pessoa foi avisada por e-mail."
+msgstr "Account rejected. The person was notified by email."
+
+#: class-sciflow-account-approval.php:310 class-sciflow-account-approval.php:311 class-sciflow-account-approval.php:325
+msgid "Cadastros"
+msgstr "Accounts"
+
+#: class-sciflow-account-approval.php:326
+msgid "Só cadastros aprovados podem submeter resumos. Quem está na lista de associados é aprovado automaticamente; os demais aguardam aprovação aqui ou no Painel da editora."
+msgstr "Only approved accounts can submit abstracts. People in the member list are approved automatically; the others wait for approval here or in the Editor dashboard."
+
+#: class-sciflow-account-approval.php:337
+msgid "Lista salva com %1$d e-mails. %2$d cadastro(s) pendente(s) aprovado(s) agora."
+msgstr "List saved with %1$d emails. %2$d pending account(s) approved now."
+
+#: class-sciflow-account-approval.php:350
+msgid "Nome"
+msgstr "Name"
+
+#: class-sciflow-account-approval.php:351 account-form.php:49 account-form.php:77
+msgid "E-mail"
+msgstr "Email"
+
+#: class-sciflow-account-approval.php:352 account-form.php:83
+msgid "Instituição"
+msgstr "Institution"
+
+#: class-sciflow-account-approval.php:353 account-form.php:87
+msgid "País"
+msgstr "Country"
+
+#: class-sciflow-account-approval.php:354
+msgid "Cadastro em"
+msgstr "Registered on"
+
+#: class-sciflow-account-approval.php:355
+msgid "Ações"
+msgstr "Actions"
+
+#: class-sciflow-account-approval.php:359
+msgid "Nenhum cadastro nesta situação."
+msgstr "No accounts with this status."
+
+#: class-sciflow-account-approval.php:372
+msgid "Aprovar"
+msgstr "Approve"
+
+#: class-sciflow-account-approval.php:375
+msgid "Recusar este cadastro? A pessoa será avisada por e-mail."
+msgstr "Reject this account? The person will be notified by email."
+
+#: class-sciflow-account-approval.php:375
+msgid "Recusar"
+msgstr "Reject"
+
+#: class-sciflow-account-approval.php:383
+msgid "Lista de associados (aprovação automática)"
+msgstr "Member list (automatic approval)"
+
+#: class-sciflow-account-approval.php:384
+msgid "Cole os e-mails dos associados ativos, por exemplo a coluna de e-mails da planilha. Qualquer formato serve: o sistema encontra os endereços no texto. Ao salvar, os cadastros pendentes com esses e-mails são aprovados."
+msgstr "Paste the emails of active members, for example the email column of the spreadsheet. Any format works: the system finds the addresses in the text. On saving, pending accounts with those emails are approved."
+
+#: class-sciflow-account-approval.php:391
+msgid "%d e-mails na lista."
+msgstr "%d emails in the list."
+
+#: class-sciflow-account-approval.php:394
+msgid "Salvar lista e aprovar pendentes"
+msgstr "Save list and approve pending"
+
+#: class-sciflow-account-approval.php:403
+msgid "Cadastro SciFlow"
+msgstr "SciFlow account"
+
+#: class-sciflow-editor-actions.php:49
+msgid "Modalidade inválida."
+msgstr "Invalid presentation type."
+
+#: class-sciflow-editor-actions.php:53
+msgid "Modalidade atualizada."
+msgstr "Presentation type updated."
+
+#: class-sciflow-editor-actions.php:97
+msgid "A habilitação só é possível para trabalhos aceitos."
+msgstr "Enablement is only possible for accepted works."
+
+#: class-sciflow-editor-actions.php:103
+msgid "Habilitação salva: o trabalho pode entrar no programa final."
+msgstr "Enablement saved: the work can be included in the final programme."
+
+#: class-sciflow-editor-actions.php:104
+msgid "Nenhum autor inscrito: o trabalho fica fora do programa final."
+msgstr "No registered author: the work stays out of the final programme."
+
+#: class-sciflow-editor-actions.php:125 class-sciflow-editor-actions.php:147
+msgid "Selecione ao menos um idioma."
+msgstr "Select at least one language."
+
+#: class-sciflow-editor-actions.php:128
+msgid "Idiomas de revisão salvos."
+msgstr "Review languages saved."
+
+#: class-sciflow-editor-actions.php:144
+msgid "Informe nome e e-mail válidos."
+msgstr "Enter a valid name and email."
+
+#: class-sciflow-editor-actions.php:192
+msgid "Revisor cadastrado. Ele receberá um e-mail para definir a senha."
+msgstr "Reviewer added. They will receive an email to set their password."
+
+#: class-sciflow-editor-actions.php:193
+msgid "Usuário existente promovido a revisor."
+msgstr "Existing user promoted to reviewer."
+
+#: class-sciflow-editor-actions.php:258
+msgid "ID"
+msgstr "ID"
+
+#: class-sciflow-editor-actions.php:258 evaluation-notification.php:52 new-submission.php:54 submission-confirmation.php:52
+msgid "Status"
+msgstr "Status"
+
+#: class-sciflow-editor-actions.php:258 assigned-reviewer.php:36 confirmation-needed.php:33 editorial-decision.php:54
+msgid "Título"
+msgstr "Title"
+
+#: class-sciflow-editor-actions.php:258 class-sciflow-loader.php:220
+msgid "Idioma"
+msgstr "Language"
+
+#: class-sciflow-editor-actions.php:259 submission-form-structured.php:193 class-sciflow-loader.php:221
+msgid "Área temática"
+msgstr "Thematic area"
+
+#: class-sciflow-editor-actions.php:259 class-sciflow-loader.php:222
+msgid "Modalidade preferida"
+msgstr "Preferred presentation"
+
+#: class-sciflow-editor-actions.php:259
+msgid "Modalidade final"
+msgstr "Final presentation"
+
+#: class-sciflow-editor-actions.php:260
+msgid "Habilitado (autor inscrito)"
+msgstr "Enabled (registered author)"
+
+#: class-sciflow-editor-actions.php:260
+msgid "Autores inscritos"
+msgstr "Registered authors"
+
+#: class-sciflow-editor-actions.php:260 submission-form-structured.php:250 class-sciflow-loader.php:223
+msgid "Apresentador"
+msgstr "Presenter"
+
+#: class-sciflow-editor-actions.php:261
+msgid "Submetido por"
+msgstr "Submitted by"
+
+#: class-sciflow-editor-actions.php:261
+msgid "E-mail de quem submeteu"
+msgstr "Submitter's email"
+
+#: class-sciflow-editor-actions.php:261
+msgid "Revisor"
+msgstr "Reviewer"
+
+#: class-sciflow-editor-actions.php:262
+msgid "Recomendação do revisor"
+msgstr "Reviewer recommendation"
+
+#: class-sciflow-editor-actions.php:262 submission-form-structured.php:324 class-sciflow-loader.php:224
+msgid "Palavras-chave"
+msgstr "Keywords"
+
+#: class-sciflow-editor-actions.php:266 class-sciflow-abstract-submission.php:241 class-sciflow-loader.php:192
+msgid "Autor %d"
+msgstr "Author %d"
+
+#: class-sciflow-editor-actions.php:268
+msgid "Afiliação %d"
+msgstr "Affiliation %d"
+
+#: class-sciflow-editor-actions.php:270
+msgid "País %d"
+msgstr "Country %d"
+
+#: class-sciflow-editor-actions.php:272
+msgid "E-mail %d"
+msgstr "Email %d"
+
+#: class-sciflow-editor-actions.php:277
+msgid "Caracteres"
+msgstr "Characters"
+
+#: class-sciflow-editor-actions.php:281 class-sciflow-email.php:508
+msgid "Aceito com correções"
+msgstr "Accepted with corrections"
+
+#: class-sciflow-editor-actions.php:320
+msgid "Sim"
+msgstr "Yes"
+
+#: class-sciflow-editor-actions.php:320
+msgid "Não"
+msgstr "No"
+
+#: class-sciflow-abstract-submission.php:210 class-sciflow-loader.php:205
+msgid "Selecione o idioma do resumo."
+msgstr "Select the language of the abstract."
+
+#: class-sciflow-abstract-submission.php:214 class-sciflow-loader.php:206
+msgid "Selecione a área temática."
+msgstr "Select the thematic area."
+
+#: class-sciflow-abstract-submission.php:217 class-sciflow-loader.php:207
+msgid "Indique a modalidade de apresentação preferida."
+msgstr "Choose your preferred presentation type."
+
+#: class-sciflow-abstract-submission.php:223 class-sciflow-loader.php:208
+msgid "Informe o título."
+msgstr "Enter the title."
+
+#: class-sciflow-abstract-submission.php:226 class-sciflow-loader.php:210
+msgid "O título deve ter no máximo %d caracteres."
+msgstr "The title must have at most %d characters."
+
+#: class-sciflow-abstract-submission.php:232
+msgid "Informe ao menos o autor principal."
+msgstr "Enter at least the main author."
+
+#: class-sciflow-abstract-submission.php:236
+msgid "Máximo de %d autores por resumo, incluindo o autor principal."
+msgstr "Up to %d authors per abstract, including the main author."
+
+#: class-sciflow-abstract-submission.php:241 class-sciflow-loader.php:190
+msgid "Autor principal"
+msgstr "Main author"
+
+#: class-sciflow-abstract-submission.php:244
+msgid "%s: preencha nome, afiliação institucional e país."
+msgstr "%s: fill in name, institutional affiliation and country."
+
+#: class-sciflow-abstract-submission.php:248
+msgid "%s: informe um e-mail válido."
+msgstr "%s: enter a valid email."
+
+#: class-sciflow-abstract-submission.php:251
+msgid "O e-mail %s aparece em mais de um autor."
+msgstr "The email %s appears in more than one author."
+
+#: class-sciflow-abstract-submission.php:255
+msgid "Os dados dos autores não podem conter links."
+msgstr "Author details cannot contain links."
+
+#: class-sciflow-abstract-submission.php:259
+msgid "Selecione o autor apresentador."
+msgstr "Select the presenting author."
+
+#: class-sciflow-abstract-submission.php:269 class-sciflow-loader.php:214
+msgid "Preencha a seção \"%s\"."
+msgstr "Fill in the \"%s\" section."
+
+#: class-sciflow-abstract-submission.php:273
+msgid "O resumo não pode conter links."
+msgstr "The abstract cannot contain links."
+
+#: class-sciflow-abstract-submission.php:281 class-sciflow-loader.php:216
+msgid "O resumo (introdução + metodologia + resultados + conclusões) deve ter entre %1$s e %2$s caracteres com espaços. Atual: %3$s."
+msgstr "The abstract (introduction + methodology + results + conclusions) must have between %1$s and %2$s characters including spaces. Current: %3$s."
+
+#: class-sciflow-abstract-submission.php:291 class-sciflow-loader.php:217
+msgid "Informe de 3 a 5 palavras-chave."
+msgstr "Enter 3 to 5 keywords."
+
+#: class-sciflow-abstract-submission.php:293 class-sciflow-loader.php:218
+msgid "As palavras-chave não podem se repetir."
+msgstr "Keywords cannot be repeated."
+
+#: class-sciflow-abstract-submission.php:297
+msgid "As palavras-chave não podem conter links."
+msgstr "Keywords cannot contain links."
+
+#: class-sciflow-abstract-submission.php:302
+msgid "O título não pode conter links."
+msgstr "The title cannot contain links."
+
+#: class-sciflow-abstract-submission.php:306 class-sciflow-loader.php:219
+msgid "É preciso aceitar os termos de submissão."
+msgstr "You must accept the submission terms."
+
+#: class-sciflow-abstract-submission.php:317
+msgid "O autor principal (%1$s) já tem %2$d resumo(s) submetido(s) como primeiro autor, o máximo permitido."
+msgstr "The main author (%1$s) already has %2$d abstract(s) submitted as first author, the maximum allowed."
+
+#: class-sciflow-abstract-submission.php:324
+msgid "Você já atingiu o limite de %d resumos."
+msgstr "You have reached the limit of %d abstracts."
+
+#: class-sciflow-abstract-submission.php:398 submission-form-structured.php:24 class-sciflow-ajax-handler.php:530
+msgid "Você não tem permissão para editar este trabalho."
+msgstr "You are not allowed to edit this work."
+
+#: class-sciflow-abstract-submission.php:400
+msgid "Este trabalho não pode ser editado agora (prazo encerrado ou etapa de avaliação)."
+msgstr "This work cannot be edited now (deadline passed or under review)."
+
+#: class-sciflow-abstract-submission.php:412 class-sciflow-ajax-handler.php:161
+msgid "Evento inválido."
+msgstr "Invalid event."
+
+#: class-sciflow-abstract-submission.php:426 class-sciflow-loader.php:204
+msgid "Revise os campos indicados:"
+msgstr "Check the fields below:"
+
+#: class-sciflow-abstract-submission.php:432 submission-form-structured.php:55
+msgid "(sem título)"
+msgstr "(untitled)"
+
+#: class-sciflow-abstract-submission.php:448
+msgid "Não foi possível salvar. Tente novamente."
+msgstr "Could not save. Try again."
+
+#: class-sciflow-abstract-submission.php:462
+msgid "Rascunho salvo. Você pode continuar depois em \"Meus trabalhos\"."
+msgstr "Draft saved. You can continue later in \"My works\"."
+
+#: class-sciflow-abstract-submission.php:474
+msgid "O autor enviou a versão corrigida do resumo."
+msgstr "The author submitted the corrected version of the abstract."
+
+#: class-sciflow-abstract-submission.php:481
+msgid "Versão corrigida enviada com sucesso!"
+msgstr "Corrected version submitted!"
+
+#: class-sciflow-abstract-submission.php:503
+msgid "Resumo submetido com sucesso! Você receberá a confirmação por e-mail."
+msgstr "Abstract submitted! You will receive a confirmation email."
+
+#: class-sciflow-abstract-submission.php:519
+msgid "Somente rascunhos podem ser excluídos."
+msgstr "Only drafts can be deleted."
+
+#: class-sciflow-abstract-submission.php:522
+msgid "Rascunho excluído."
+msgstr "Draft deleted."
+
+#: class-sciflow-review.php:34
+msgid "Você não é o revisor designado."
+msgstr "You are not the assigned reviewer."
+
+#: class-sciflow-review.php:40
+msgid "Você não pode revisar o seu próprio trabalho."
+msgstr "You cannot review your own work."
+
+#: class-sciflow-review.php:45
+msgid "O trabalho não está em fase de avaliação."
+msgstr "The work is not under review."
+
+#: class-sciflow-review.php:58
+msgid "Decisão do revisor inválida."
+msgstr "Invalid reviewer decision."
+
+#: class-sciflow-review.php:63
+msgid "Escreva o parecer para o autor."
+msgstr "Write the review for the author."
+
+#: class-sciflow-review.php:141
+msgid "Nota obrigatória ausente: %s. Por favor, preencha todas as notas antes de enviar."
+msgstr "Missing required score: %s. Fill in all scores before sending."
+
+#: class-sciflow-review.php:146
+msgid "Nota fora do intervalo (0-10): %s"
+msgstr "Score out of range (0-10): %s"
+
+#: class-sciflow-editorial.php:35
+msgid "O trabalho precisa estar com status \"Submetido\" ou \"Apto para Revisão\"."
+msgstr "The work must be \"Submitted\" or \"Ready for review\"."
+
+#: class-sciflow-editorial.php:46
+msgid "O usuário não tem papel de revisor."
+msgstr "The user does not have the reviewer role."
+
+#: class-sciflow-editorial.php:53
+msgid "O autor do trabalho não pode ser atribuído como revisor de seu próprio trabalho."
+msgstr "The author cannot be assigned as reviewer of their own work."
+
+#: class-sciflow-editorial.php:58
+msgid "Este revisor já está designado."
+msgstr "This reviewer is already assigned."
+
+#: class-sciflow-editorial.php:61
+msgid "O trabalho foi redistribuído para outro revisor."
+msgstr "The work was reassigned to another reviewer."
+
+#: class-sciflow-editorial.php:94
+msgid "O trabalho precisa estar submetido ou aguardando decisão para receber um parecer editorial."
+msgstr "The work must be submitted or awaiting decision to receive an editorial decision."
+
+#: class-sciflow-editorial.php:99
+msgid "Este trabalho já passou pela rodada de correções permitida. Decida entre aceitar ou rejeitar."
+msgstr "This work has already used its correction round. Choose between accepting and rejecting."
+
+#: class-sciflow-editorial.php:167
+msgid "O trabalho precisa ter um pôster enviado para receber uma decisão."
+msgstr "The work must have a poster uploaded to receive a decision."
+
+#: class-sciflow-status-manager.php:29
+msgid "Rascunho"
+msgstr "Draft"
+
+#: class-sciflow-status-manager.php:30
+msgid "Aguardando Pagamento"
+msgstr "Awaiting payment"
+
+#: class-sciflow-status-manager.php:32
+msgid "SUBMETIDO COM ALTERAÇÕES"
+msgstr "SUBMITTED WITH CHANGES"
+
+#: class-sciflow-status-manager.php:33
+msgid "Em Avaliação"
+msgstr "Under review"
+
+#: class-sciflow-status-manager.php:34
+msgid "Aguardando Parecer do Editor"
+msgstr "Awaiting editor decision"
+
+#: class-sciflow-status-manager.php:35 class-sciflow-email.php:509
+msgid "Necessita Alterações"
+msgstr "Changes required"
+
+#: class-sciflow-status-manager.php:36
+msgid "Aprovado / Aguardando Pôster"
+msgstr "Approved / Awaiting poster"
+
+#: class-sciflow-status-manager.php:37 class-sciflow-email.php:507
+msgid "Reprovado"
+msgstr "Rejected"
+
+#: class-sciflow-status-manager.php:38
+msgid "Aprovado com Considerações"
+msgstr "Approved with considerations"
+
+#: class-sciflow-status-manager.php:39
+msgid "Apto para Revisão"
+msgstr "Ready for review"
+
+#: class-sciflow-status-manager.php:40
+msgid "Aprovado / Concluído"
+msgstr "Approved / Completed"
+
+#: class-sciflow-status-manager.php:41
+msgid "Pôster Enviado"
+msgstr "Poster submitted"
+
+#: class-sciflow-status-manager.php:42 class-sciflow-email.php:512
+msgid "Pôster Aprovado"
+msgstr "Poster approved"
+
+#: class-sciflow-status-manager.php:43
+msgid "Pôster em Correção"
+msgstr "Poster under correction"
+
+#: class-sciflow-status-manager.php:44
+msgid "Pôster Reenviado"
+msgstr "Poster resubmitted"
+
+#: class-sciflow-status-manager.php:45 class-sciflow-email.php:513
+msgid "Pôster Reprovado"
+msgstr "Poster rejected"
+
+#: class-sciflow-status-manager.php:46
+msgid "Aguardando Confirmação"
+msgstr "Awaiting confirmation"
+
+#: class-sciflow-status-manager.php:47
+msgid "Confirmado"
+msgstr "Confirmed"
+
+#: class-sciflow-status-manager.php:49
+msgid "Aguardando Envio do Pôster"
+msgstr "Awaiting poster upload"
+
+#: class-sciflow-status-manager.php:95
+msgid "Transição inválida: %s → %s"
+msgstr "Invalid transition: %s → %s"
+
+#: class-sciflow-status-manager.php:296
+msgid "Trabalho rejeitado por não cumprir o prazo de revisão."
+msgstr "Work rejected for missing the revision deadline."
+
+#: class-sciflow-status-manager.php:347
+msgid "Pôster rejeitado por não cumprir o prazo de envio/revisão."
+msgstr "Poster rejected for missing the upload/revision deadline."
+
+#: class-sciflow-email.php:289
+msgid "Trabalho:"
+msgstr "Work:"
+
+#: class-sciflow-email.php:290
+msgid "Evento:"
+msgstr "Event:"
+
+#: class-sciflow-email.php:291
+msgid "Status:"
+msgstr "Status:"
+
+#: class-sciflow-email.php:300
+msgid "Acessar Área Logada"
+msgstr "Go to your account"
+
+#: class-sciflow-email.php:321
+msgid "Um novo trabalho foi submetido e requer sua atenção."
+msgstr "A new work was submitted and needs your attention."
+
+#: class-sciflow-email.php:322
+msgid "[%s] Novo Trabalho Submetido: %s"
+msgstr "[%s] New work submitted: %s"
+
+#: class-sciflow-email.php:351
+msgid "Cadastro aprovado"
+msgstr "Account approved"
+
+#: class-sciflow-email.php:353
+msgid "Olá, %1$s! Seu cadastro foi aprovado e o envio de resumos para o %2$s está liberado."
+msgstr "Hello, %1$s! Your account was approved and you can now submit abstracts to the %2$s."
+
+#: class-sciflow-email.php:355
+msgid "Submeter resumo"
+msgstr "Submit abstract"
+
+#: class-sciflow-email.php:357
+msgid "Cadastro não aprovado"
+msgstr "Account not approved"
+
+#: class-sciflow-email.php:359
+msgid "Olá, %1$s. Não foi possível confirmar seu cadastro para submeter resumos ao %2$s. Se você é associado ativo, responda a este e-mail ou fale com a organização."
+msgstr "Hello, %1$s. We could not confirm your account to submit abstracts to the %2$s. If you are an active member, reply to this email or contact the organisers."
+
+#: class-sciflow-email.php:362
+msgid "Cadastro recebido"
+msgstr "Account received"
+
+#: class-sciflow-email.php:364
+msgid "Olá, %1$s! Recebemos seu cadastro no %2$s. A organização vai confirmar sua associação e você receberá um e-mail quando o envio de resumos for liberado."
+msgstr "Hello, %1$s! We received your account for the %2$s. The organisers will confirm your membership and you will get an email when abstract submission is enabled."
+
+#: class-sciflow-email.php:366 editorial-decision.php:91
+msgid "Acessar Meu Painel"
+msgstr "Go to my dashboard"
+
+#: class-sciflow-email.php:396
+msgid "Novo cadastro para aprovar"
+msgstr "New account to approve"
+
+#: class-sciflow-email.php:397
+msgid "Uma pessoa se cadastrou e aguarda a aprovação para submeter resumos. Confira se ela é associada ativa e aprove ou recuse o cadastro."
+msgstr "Someone signed up and is waiting for approval to submit abstracts. Check whether they are an active member and approve or reject the account."
+
+#: class-sciflow-email.php:401
+msgid "Ver cadastros pendentes"
+msgstr "View pending accounts"
+
+#: class-sciflow-email.php:433
+msgid "Recebemos sua submissão com sucesso! Você pode acompanhar o status pelo seu painel."
+msgstr "We received your submission! You can follow its status in your dashboard."
+
+#: class-sciflow-email.php:434
+msgid "[%s] Confirmação de Submissão: %s"
+msgstr "[%s] Submission confirmation: %s"
+
+#: class-sciflow-email.php:451
+msgid "Você foi designado para avaliar o trabalho abaixo."
+msgstr "You have been assigned to review the work below."
+
+#: class-sciflow-email.php:452
+msgid "[%s] Trabalho Atribuído Para Revisão: %s"
+msgstr "[%s] Work assigned for review: %s"
+
+#: class-sciflow-email.php:469
+msgid "Seu trabalho foi enviado para avaliação pela Comissão Científica. Você receberá uma notificação assim que o parecer estiver disponível."
+msgstr "Your work has been sent to the Scientific Committee for review. You will be notified as soon as the decision is available."
+
+#: class-sciflow-email.php:470
+msgid "[%s] Trabalho em Avaliação: %s"
+msgstr "[%s] Work under review: %s"
+
+#: class-sciflow-email.php:485
+msgid "Um revisor completou a avaliação do trabalho abaixo."
+msgstr "A reviewer has completed the review of the work below."
+
+#: class-sciflow-email.php:486
+msgid "[%s] Revisão Concluída: %s"
+msgstr "[%s] Review completed: %s"
+
+#: class-sciflow-email.php:508
+msgid "Devolvido para Alterações"
+msgstr "Returned for changes"
+
+#: class-sciflow-email.php:510
+msgid "Enviado para Reavaliação"
+msgstr "Sent for re-review"
+
+#: class-sciflow-email.php:514
+msgid "Pôster Necessita Correção"
+msgstr "Poster needs correction"
+
+#: class-sciflow-email.php:530
+msgid "O editor tomou uma decisão sobre seu trabalho: <strong>%s</strong>."
+msgstr "The editor has made a decision on your work: <strong>%s</strong>."
+
+#: class-sciflow-email.php:534
+msgid "Faça as correções indicadas e envie a nova versão pelo seu painel. Há uma única rodada de correções."
+msgstr "Make the requested corrections and send the new version from your dashboard. There is a single correction round."
+
+#: class-sciflow-email.php:539
+msgid "Modalidade de apresentação: <strong>%s</strong>."
+msgstr "Presentation type: <strong>%s</strong>."
+
+#: class-sciflow-email.php:542
+msgid "Lembre-se: a aceitação não isenta da taxa de inscrição, e pelo menos um dos autores deve estar inscrito no congresso para apresentar o trabalho."
+msgstr "Remember: acceptance does not waive the registration fee, and at least one of the authors must be registered for the congress to present the work."
+
+#: class-sciflow-email.php:546
+msgid "[%s] Decisão Editorial: %s"
+msgstr "[%s] Editorial decision: %s"
+
+#: class-sciflow-email.php:565
+msgid "O editor solicitou que você reavalie o trabalho abaixo após as alterações ou considerações editoriais."
+msgstr "The editor asked you to review the work below again after the changes or editorial remarks."
+
+#: class-sciflow-email.php:566
+msgid "[%s] Reavaliação Solicitada: %s"
+msgstr "[%s] Re-review requested: %s"
+
+#: class-sciflow-email.php:578
+msgid "Aprovado — Aguardando Pôster"
+msgstr "Approved — Awaiting poster"
+
+#: class-sciflow-email.php:580
+msgid "Trabalho Aprovado"
+msgstr "Work approved"
+
+#: class-sciflow-email.php:588
+msgid "Seu trabalho foi aprovado! Por favor, envie o pôster em formato PDF."
+msgstr "Your work has been approved! Please upload the poster as a PDF."
+
+#: class-sciflow-email.php:590
+msgid "[%s] Trabalho Aprovado — Envie Seu Pôster: %s"
+msgstr "[%s] Work approved — Upload your poster: %s"
+
+#: class-sciflow-email.php:611
+msgid "Seu pôster corrigido foi recebido. O comitê irá avaliar e você será notificado em breve."
+msgstr "Your corrected poster was received. The committee will review it and notify you soon."
+
+#: class-sciflow-email.php:612
+msgid "Recebemos seu pôster! Ele está sendo avaliado pelo comitê científico."
+msgstr "We received your poster! It is being reviewed by the scientific committee."
+
+#: class-sciflow-email.php:614
+msgid "Pôster Corrigido Recebido"
+msgstr "Corrected poster received"
+
+#: class-sciflow-email.php:615
+msgid "Pôster Recebido com Sucesso"
+msgstr "Poster received"
+
+#: class-sciflow-email.php:619
+msgid "[%s] Pôster Corrigido Recebido: %s"
+msgstr "[%s] Corrected poster received: %s"
+
+#: class-sciflow-email.php:620
+msgid "[%s] Pôster Enviado: %s"
+msgstr "[%s] Poster submitted: %s"
+
+#: class-sciflow-email.php:674
+msgid "Seu trabalho foi selecionado para apresentação! Confirme até <strong>%s</strong> (3 dias)."
+msgstr "Your work was selected for presentation! Confirm by <strong>%s</strong> (3 days)."
+
+#: class-sciflow-email.php:679
+msgid "[%s] Confirmação de Apresentação: %s"
+msgstr "[%s] Presentation confirmation: %s"
+
+#: class-sciflow-email.php:721
+msgid "O autor submeteu o trabalho com alterações."
+msgstr "The author submitted the work with changes."
+
+#: class-sciflow-email.php:722
+msgid "Trabalho Submetido com Alterações"
+msgstr "Work submitted with changes"
+
+#: class-sciflow-email.php:723
+msgid "[%s] Trabalho Submetido com Alterações: %s"
+msgstr "[%s] Work submitted with changes: %s"
+
+#: class-sciflow-email.php:725
+msgid "O autor enviou o pôster final para este trabalho."
+msgstr "The author uploaded the final poster for this work."
+
+#: class-sciflow-email.php:726
+msgid "Pôster Enviado pelo Autor"
+msgstr "Poster uploaded by the author"
+
+#: class-sciflow-email.php:727 class-sciflow-email.php:731 class-sciflow-email.php:734
+msgid "[%s] Alteração de Status: %s"
+msgstr "[%s] Status change: %s"
+
+#: class-sciflow-email.php:729
+msgid "O autor reenviou o pôster após as correções solicitadas."
+msgstr "The author resubmitted the poster after the requested corrections."
+
+#: class-sciflow-email.php:730
+msgid "Pôster Corrigido Enviado"
+msgstr "Corrected poster submitted"
+
+#: class-sciflow-email.php:733
+msgid "Alteração de Status"
+msgstr "Status change"
+
+#: class-sciflow-email.php:775
+msgid "[%s] Lembrete: Alterações Necessárias em seu Trabalho"
+msgstr "[%s] Reminder: changes needed in your work"
+
+#: class-sciflow-email.php:809
+msgid "[%s] Lembrete: Reenvio de Pôster Necessário"
+msgstr "[%s] Reminder: poster resubmission needed"
+
+#: class-sciflow-email.php:842
+msgid "[%s] Lembrete: Envio de Pôster Necessário"
+msgstr "[%s] Reminder: poster upload needed"
+
+#: class-sciflow-email.php:885
+msgid "[%s] Data de Apresentação: %s"
+msgstr "[%s] Presentation date: %s"
+
+#: assigned-reviewer.php:26
+msgid "Trabalho Atribuído Para Revisão"
+msgstr "Work assigned for review"
+
+#: assigned-reviewer.php:44 confirmation-needed.php:41 editorial-decision.php:62 evaluation-notification.php:44
+msgid "Evento"
+msgstr "Event"
+
+#: assigned-reviewer.php:54
+msgid "Avaliar Trabalho"
+msgstr "Review work"
+
+#: confirmation-needed.php:23
+msgid "Trabalho Selecionado!"
+msgstr "Work selected!"
+
+#: confirmation-needed.php:51
+msgid "Confirme sua apresentação até %s"
+msgstr "Confirm your presentation by %s"
+
+#: confirmation-needed.php:54
+msgid "Caso não confirme no prazo, o próximo classificado será convocado."
+msgstr "If you do not confirm in time, the next ranked work will be invited."
+
+#: confirmation-needed.php:60 class-sciflow-pages.php:138
+msgid "Confirmar Apresentação"
+msgstr "Confirm presentation"
+
+#: editor-status-change.php:40
+msgid "Acessar o Trabalho"
+msgstr "Open the work"
+
+#: editorial-decision.php:44
+msgid "Decisão sobre o Pôster"
+msgstr "Poster decision"
+
+#: editorial-decision.php:44
+msgid "Decisão Editorial"
+msgstr "Editorial decision"
+
+#: editorial-decision.php:70
+msgid "Decisão (Pôster)"
+msgstr "Decision (poster)"
+
+#: editorial-decision.php:70
+msgid "Decisão"
+msgstr "Decision"
+
+#: editorial-decision.php:81
+msgid "Observações do Comitê:"
+msgstr "Committee remarks:"
+
+#: evaluation-notification.php:26
+msgid "Trabalho em Avaliação"
+msgstr "Work under review"
+
+#: evaluation-notification.php:62
+msgid "Ver Detalhes do Trabalho"
+msgstr "View work details"
+
+#: new-submission.php:28
+msgid "Novo Trabalho Submetido"
+msgstr "New work submitted"
+
+#: new-submission.php:64
+msgid "Acessar Painel"
+msgstr "Open dashboard"
+
+#: new-submission.php:70
+msgid "Este é um e-mail automático."
+msgstr "This is an automatic email."
+
+#: poster-request.php:23
+msgid "Trabalho Aprovado!"
+msgstr "Work approved!"
+
+#: poster-request.php:52
+msgid "Próximo passo:"
+msgstr "Next step:"
+
+#: poster-request.php:54
+msgid "Envie seu pôster em formato PDF pela plataforma."
+msgstr "Upload your poster as a PDF on the platform."
+
+#: poster-request.php:62 class-sciflow-pages.php:129
+msgid "Enviar Pôster"
+msgstr "Upload poster"
+
+#: review-complete.php:26
+msgid "Revisão Concluída"
+msgstr "Review completed"
+
+#: review-complete.php:54
+msgid "Acessar Painel Editorial"
+msgstr "Open editorial dashboard"
+
+#: submission-confirmation.php:26
+msgid "Confirmação de Submissão"
+msgstr "Submission confirmation"
+
+#: submission-confirmation.php:62
+msgid "Ver no Dashboard"
+msgstr "View in dashboard"
+
+#: submission-form-structured.php:32
+msgid "O prazo encerrou em %s."
+msgstr "The deadline was %s."
+
+#: submission-form-structured.php:36
+msgid "Este trabalho já foi enviado e está em avaliação. Ele só pode ser editado se a editora solicitar correções."
+msgstr "This work has already been submitted and is under review. It can only be edited if the editor requests corrections."
+
+#: submission-form-structured.php:38 submission-form-structured.php:45
+msgid "Ver meus trabalhos"
+msgstr "View my works"
+
+#: submission-form-structured.php:80
+msgid "Contexto, justificativa e objetivo do trabalho."
+msgstr "Background, rationale and objective of the work."
+
+#: submission-form-structured.php:81
+msgid "Material, local, delineamento e métodos de análise."
+msgstr "Material, location, design and methods of analysis."
+
+#: submission-form-structured.php:82
+msgid "Principais resultados obtidos (sem tabelas ou figuras)."
+msgstr "Main results obtained (no tables or figures)."
+
+#: submission-form-structured.php:83
+msgid "Conclusões apoiadas pelos resultados."
+msgstr "Conclusions supported by the results."
+
+#: submission-form-structured.php:87
+msgid "Alemanha"
+msgstr "Germany"
+
+#: submission-form-structured.php:87
+msgid "Argentina"
+msgstr "Argentina"
+
+#: submission-form-structured.php:87
+msgid "Austrália"
+msgstr "Australia"
+
+#: submission-form-structured.php:87
+msgid "Bolívia"
+msgstr "Bolivia"
+
+#: submission-form-structured.php:88
+msgid "Brasil"
+msgstr "Brazil"
+
+#: submission-form-structured.php:88
+msgid "Canadá"
+msgstr "Canada"
+
+#: submission-form-structured.php:88
+msgid "Chile"
+msgstr "Chile"
+
+#: submission-form-structured.php:88
+msgid "China"
+msgstr "China"
+
+#: submission-form-structured.php:89
+msgid "Colômbia"
+msgstr "Colombia"
+
+#: submission-form-structured.php:89
+msgid "Costa Rica"
+msgstr "Costa Rica"
+
+#: submission-form-structured.php:89
+msgid "Cuba"
+msgstr "Cuba"
+
+#: submission-form-structured.php:89
+msgid "Equador"
+msgstr "Ecuador"
+
+#: submission-form-structured.php:90
+msgid "El Salvador"
+msgstr "El Salvador"
+
+#: submission-form-structured.php:90
+msgid "Espanha"
+msgstr "Spain"
+
+#: submission-form-structured.php:90
+msgid "Estados Unidos"
+msgstr "United States"
+
+#: submission-form-structured.php:90
+msgid "França"
+msgstr "France"
+
+#: submission-form-structured.php:91
+msgid "Guatemala"
+msgstr "Guatemala"
+
+#: submission-form-structured.php:91
+msgid "Honduras"
+msgstr "Honduras"
+
+#: submission-form-structured.php:91
+msgid "Índia"
+msgstr "India"
+
+#: submission-form-structured.php:91
+msgid "Itália"
+msgstr "Italy"
+
+#: submission-form-structured.php:92
+msgid "Japão"
+msgstr "Japan"
+
+#: submission-form-structured.php:92
+msgid "México"
+msgstr "Mexico"
+
+#: submission-form-structured.php:92
+msgid "Nicarágua"
+msgstr "Nicaragua"
+
+#: submission-form-structured.php:92
+msgid "Panamá"
+msgstr "Panama"
+
+#: submission-form-structured.php:93
+msgid "Paraguai"
+msgstr "Paraguay"
+
+#: submission-form-structured.php:93
+msgid "Peru"
+msgstr "Peru"
+
+#: submission-form-structured.php:93
+msgid "Portugal"
+msgstr "Portugal"
+
+#: submission-form-structured.php:93
+msgid "Porto Rico"
+msgstr "Puerto Rico"
+
+#: submission-form-structured.php:94
+msgid "Reino Unido"
+msgstr "United Kingdom"
+
+#: submission-form-structured.php:94
+msgid "República Dominicana"
+msgstr "Dominican Republic"
+
+#: submission-form-structured.php:94
+msgid "África do Sul"
+msgstr "South Africa"
+
+#: submission-form-structured.php:95
+msgid "Uruguai"
+msgstr "Uruguay"
+
+#: submission-form-structured.php:95
+msgid "Venezuela"
+msgstr "Venezuela"
+
+#: submission-form-structured.php:101
+msgid "Declaro que todos os autores concordam com a submissão, que o trabalho é original e que li e aceito as normas do congresso. Autorizo o uso dos dados informados para a organização do evento e a publicação dos anais."
+msgstr "I declare that all authors agree with this submission, that the work is original and that I have read and accept the congress rules. I authorise the use of the information provided for organising the event and publishing the proceedings."
+
+#: submission-form-structured.php:122
+msgid "Correções solicitadas pela editora"
+msgstr "Corrections requested by the editor"
+
+#: submission-form-structured.php:126
+msgid "Há uma única rodada de correções. Revise o resumo e envie a versão corrigida."
+msgstr "There is a single correction round. Revise the abstract and send the corrected version."
+
+#: submission-form-structured.php:133
+msgid "Resumo entre %1$s e %2$s caracteres com espaços (sem contar título, autores e palavras-chave), estruturado em introdução, metodologia, resultados e conclusões."
+msgstr "Abstract of %1$s to %2$s characters including spaces (excluding title, authors and keywords), structured as introduction, methodology, results and conclusions."
+
+#: submission-form-structured.php:139
+msgid "Até %d autores, incluindo o autor principal, cada um com sua afiliação institucional."
+msgstr "Up to %d authors, including the main author, each with their institutional affiliation."
+
+#: submission-form-structured.php:145
+msgid "No máximo %d resumo por pessoa como primeiro autor."
+msgid_plural "No máximo %d resumos por pessoa como primeiro autor."
+msgstr[0] "At most %d abstract per person as first author."
+msgstr[1] "At most %d abstracts per person as first author."
+
+#: submission-form-structured.php:149
+msgid "3 a 5 palavras-chave. Resumos em português, espanhol ou inglês."
+msgstr "3 to 5 keywords. Abstracts in Spanish, English or Portuguese."
+
+#: submission-form-structured.php:153
+msgid "Prazo de envio: %s"
+msgstr "Submission deadline: %s"
+
+#: submission-form-structured.php:180
+msgid "Classificação"
+msgstr "Classification"
+
+#: submission-form-structured.php:183
+msgid "Idioma do resumo"
+msgstr "Language of the abstract"
+
+#: submission-form-structured.php:185 submission-form-structured.php:195
+msgid "Selecione"
+msgstr "Select"
+
+#: submission-form-structured.php:206
+msgid "Modalidade de apresentação preferida"
+msgstr "Preferred presentation type"
+
+#: submission-form-structured.php:218
+msgid "O Comitê Científico decide a modalidade final."
+msgstr "The Scientific Committee decides the final presentation type."
+
+#: submission-form-structured.php:227
+msgid "Título do trabalho"
+msgstr "Title of the work"
+
+#: submission-form-structured.php:228
+msgid "Itálico (selecione o texto)"
+msgstr "Italic (select the text)"
+
+#: submission-form-structured.php:231
+msgid "Use itálico para nomes científicos, ex.: Passiflora edulis"
+msgstr "Use italics for scientific names, e.g. Passiflora edulis"
+
+#: submission-form-structured.php:237
+msgid "Autores"
+msgstr "Authors"
+
+#: submission-form-structured.php:240
+msgid "Informe os autores na ordem de publicação (até %d). O primeiro é o autor principal. Marque quem apresentará o trabalho."
+msgstr "List the authors in publication order (up to %d). The first one is the main author. Mark who will present the work."
+
+#: submission-form-structured.php:251 submission-form-structured.php:251
+msgid "Subir"
+msgstr "Move up"
+
+#: submission-form-structured.php:252 submission-form-structured.php:252
+msgid "Descer"
+msgstr "Move down"
+
+#: submission-form-structured.php:253 submission-form-structured.php:253
+msgid "Remover"
+msgstr "Remove"
+
+#: submission-form-structured.php:257
+msgid "Nome completo *"
+msgstr "Full name *"
+
+#: submission-form-structured.php:258
+msgid "E-mail *"
+msgstr "Email *"
+
+#: submission-form-structured.php:259
+msgid "Afiliação institucional *"
+msgstr "Institutional affiliation *"
+
+#: submission-form-structured.php:260
+msgid "País *"
+msgstr "Country *"
+
+#: submission-form-structured.php:270
+msgid "Adicionar autor"
+msgstr "Add author"
+
+#: submission-form-structured.php:275
+msgid "Resumo"
+msgstr "Abstract"
+
+#: submission-form-structured.php:276
+msgid "Use o botão I para nomes científicos em itálico. Não inclua tabelas, figuras, referências ou links."
+msgstr "Use the I button for scientific names in italics. Do not include tables, figures, references or links."
+
+#: submission-form-structured.php:314
+msgid "caracteres com espaços (mínimo %1$s, máximo %2$s)"
+msgstr "characters including spaces (minimum %1$s, maximum %2$s)"
+
+#: submission-form-structured.php:325
+msgid "De 3 a 5, diferentes das palavras do título."
+msgstr "3 to 5, different from the words in the title."
+
+#: submission-form-structured.php:329
+msgid "Palavra-chave %d"
+msgstr "Keyword %d"
+
+#: submission-form-structured.php:336
+msgid "Mensagem à editora (opcional)"
+msgstr "Message to the editor (optional)"
+
+#: submission-form-structured.php:337
+msgid "Explique brevemente as alterações feitas."
+msgstr "Briefly explain the changes you made."
+
+#: submission-form-structured.php:347
+msgid "Salvar rascunho"
+msgstr "Save draft"
+
+#: submission-form-structured.php:350
+msgid "Revisar e enviar correção"
+msgstr "Review and send correction"
+
+#: submission-form-structured.php:350
+msgid "Revisar e submeter"
+msgstr "Review and submit"
+
+#: submission-form-structured.php:357
+msgid "Confira antes de enviar"
+msgstr "Check before submitting"
+
+#: submission-form-structured.php:360
+msgid "Voltar e editar"
+msgstr "Back to editing"
+
+#: submission-form-structured.php:361
+msgid "Confirmar envio"
+msgstr "Confirm submission"
+
+#: account-form.php:23
+msgid "Você está conectado como %s."
+msgstr "You are signed in as %s."
+
+#: account-form.php:26
+msgid "Ir para o meu painel"
+msgstr "Go to my dashboard"
+
+#: account-form.php:27
+msgid "Sair"
+msgstr "Sign out"
+
+#: account-form.php:39 account-form.php:60 class-sciflow-pages.php:54
+msgid "Entrar"
+msgstr "Sign in"
+
+#: account-form.php:40 account-form.php:109
+msgid "Criar conta"
+msgstr "Create account"
+
+#: account-form.php:53
+msgid "Senha"
+msgstr "Password"
+
+#: account-form.php:57
+msgid "Manter conectado"
+msgstr "Keep me signed in"
+
+#: account-form.php:58
+msgid "Esqueci minha senha"
+msgstr "Forgot my password"
+
+#: account-form.php:68
+msgid "Crie sua conta para submeter resumos. A submissão não exige inscrição prévia no congresso."
+msgstr "Create your account to submit abstracts. Submitting does not require prior registration for the congress."
+
+#: account-form.php:70
+msgid "O envio de resumos é exclusivo para associados ativos. Depois do cadastro, a organização confirma sua associação e libera o envio; você recebe um e-mail."
+msgstr "Abstract submission is open to active members only. After you sign up, the organisers confirm your membership and enable submission; you will get an email."
+
+#: account-form.php:73
+msgid "Nome completo"
+msgstr "Full name"
+
+#: account-form.php:79
+msgid "Toda a comunicação sobre os trabalhos será enviada para este e-mail."
+msgstr "All communication about your works will be sent to this email."
+
+#: account-form.php:92
+msgid "Senha (mínimo 8 caracteres)"
+msgstr "Password (at least 8 characters)"
+
+#: account-form.php:101
+msgid "Li e aceito a <a href=\"%s\" target=\"_blank\" rel=\"noopener\">política de privacidade</a>."
+msgstr "I have read and accept the <a href=\"%s\" target=\"_blank\" rel=\"noopener\">privacy policy</a>."
+
+#: account-form.php:105
+msgid "Autorizo o uso dos meus dados para a organização do congresso."
+msgstr "I authorise the use of my data for organising the congress."
+
+#: class-sciflow-loader.php:194
+msgid "%1$d de %2$d autores"
+msgstr "%1$d of %2$d authors"
+
+#: class-sciflow-loader.php:196
+msgid "Faltam %s caracteres"
+msgstr "%s characters to go"
+
+#: class-sciflow-loader.php:198
+msgid "Excedeu em %s caracteres"
+msgstr "%s characters over the limit"
+
+#: class-sciflow-loader.php:199
+msgid "Dentro do limite"
+msgstr "Within the limit"
+
+#: class-sciflow-loader.php:200
+msgid "Selecione o texto que deve ficar em itálico."
+msgstr "Select the text that should be in italics."
+
+#: class-sciflow-loader.php:201 class-sciflow-loader.php:252
+msgid "Enviando..."
+msgstr "Sending..."
+
+#: class-sciflow-loader.php:202
+msgid "Não foi possível salvar."
+msgstr "Could not save."
+
+#: class-sciflow-loader.php:203 class-sciflow-loader.php:237
+msgid "Erro de conexão. Tente novamente."
+msgstr "Connection error. Try again."
+
+#: class-sciflow-loader.php:212
+msgid "%s: preencha nome, e-mail válido (sem repetir), afiliação institucional e país."
+msgstr "%s: fill in name, a valid email (not repeated), institutional affiliation and country."
+
+#: class-sciflow-loader.php:226
+msgid "Total do resumo: %s caracteres com espaços."
+msgstr "Abstract total: %s characters including spaces."
+
+#: class-sciflow-loader.php:236
+msgid "Salvando..."
+msgstr "Saving..."
+
+#: class-sciflow-loader.php:238
+msgid "Confirma esta ação?"
+msgstr "Confirm this action?"
+
+#: class-sciflow-loader.php:239
+msgid "Confirma a decisão? O autor será notificado por e-mail."
+msgstr "Confirm the decision? The author will be notified by email."
+
+#: class-sciflow-loader.php:240
+msgid "Excluir este rascunho? Esta ação não pode ser desfeita."
+msgstr "Delete this draft? This cannot be undone."
+
+#: class-sciflow-loader.php:241
+msgid "Selecione um revisor."
+msgstr "Select a reviewer."
+
+#: class-sciflow-loader.php:242
+msgid "Atenção: este revisor não indicou o idioma do resumo. Deseja designá-lo mesmo assim?"
+msgstr "Warning: this reviewer has not listed the abstract's language. Assign anyway?"
+
+#: class-sciflow-loader.php:250
+msgid "Caracteres: %d / %d"
+msgstr "Characters: %d / %d"
+
+#: class-sciflow-loader.php:251
+msgid "Limite de caracteres excedido!"
+msgstr "Character limit exceeded!"
+
+#: class-sciflow-loader.php:253
+msgid "Erro no upload. Verifique o arquivo."
+msgstr "Upload failed. Check the file."
+
+#: class-sciflow-loader.php:254
+msgid "Confirma a submissão do trabalho?"
+msgstr "Confirm the submission of the work?"
+
+#: class-sciflow-ajax-handler.php:116
+msgid "Rascunho salvo com sucesso!"
+msgstr "Draft saved!"
+
+#: class-sciflow-ajax-handler.php:116
+msgid "Trabalho submetido com sucesso! Redirecionando..."
+msgstr "Work submitted! Redirecting..."
+
+#: class-sciflow-ajax-handler.php:130
+msgid "Permissão negada."
+msgstr "Permission denied."
+
+#: class-sciflow-ajax-handler.php:137
+msgid "O título é obrigatório."
+msgstr "The title is required."
+
+#: class-sciflow-ajax-handler.php:141
+msgid "O arquivo da palestra é obrigatório."
+msgstr "The talk file is required."
+
+#: class-sciflow-ajax-handler.php:155
+msgid "Apenas arquivos Word (.doc, .docx) são aceitos."
+msgstr "Only Word files (.doc, .docx) are accepted."
+
+#: class-sciflow-ajax-handler.php:167
+msgid "O título não pode conter links/URLs."
+msgstr "The title cannot contain links/URLs."
+
+#: class-sciflow-ajax-handler.php:181
+msgid "Erro ao salvar a palestra."
+msgstr "Error saving the talk."
+
+#: class-sciflow-ajax-handler.php:209
+msgid "Erro desconhecido ao criar anexo."
+msgstr "Unknown error creating the attachment."
+
+#: class-sciflow-ajax-handler.php:210
+msgid "Erro ao processar o anexo: "
+msgstr "Error processing the attachment: "
+
+#: class-sciflow-ajax-handler.php:227
+msgid "Palestra enviada com sucesso."
+msgstr "Talk submitted."
+
+#: class-sciflow-ajax-handler.php:252
+msgid "O prazo para envio de correções foi encerrado."
+msgstr "The deadline for corrections has passed."
+
+#: class-sciflow-ajax-handler.php:287
+msgid "Trabalho reenviado com sucesso! Redirecionando..."
+msgstr "Work resubmitted! Redirecting..."
+
+#: class-sciflow-ajax-handler.php:326
+msgid "Avaliação enviada com sucesso!"
+msgstr "Review submitted!"
+
+#: class-sciflow-ajax-handler.php:345
+msgid "Revisor atribuído com sucesso!"
+msgstr "Reviewer assigned!"
+
+#: class-sciflow-ajax-handler.php:367
+msgid "Decisão registrada com sucesso!"
+msgstr "Decision recorded!"
+
+#: class-sciflow-ajax-handler.php:380
+msgid "Nenhum arquivo enviado."
+msgstr "No file was uploaded."
+
+#: class-sciflow-ajax-handler.php:393
+msgid "Pôster enviado com sucesso!"
+msgstr "Poster uploaded!"
+
+#: class-sciflow-ajax-handler.php:416
+msgid "Decisão do pôster registrada com sucesso!"
+msgstr "Poster decision recorded!"
+
+#: class-sciflow-ajax-handler.php:428 class-sciflow-ajax-handler.php:450
+msgid "Você não tem permissão para este trabalho."
+msgstr "You do not have access to this work."
+
+#: class-sciflow-ajax-handler.php:455
+msgid "Cobrança não encontrada."
+msgstr "Charge not found."
+
+#: class-sciflow-ajax-handler.php:470
+msgid "Pagamento confirmado!"
+msgstr "Payment confirmed!"
+
+#: class-sciflow-ajax-handler.php:471
+msgid "Pagamento ainda não confirmado."
+msgstr "Payment not confirmed yet."
+
+#: class-sciflow-ajax-handler.php:484
+msgid "Permissão insuficiente. Somente administradores podem confirmar pagamentos manualmente."
+msgstr "Insufficient permission. Only administrators can confirm payments manually."
+
+#: class-sciflow-ajax-handler.php:495
+msgid "Pagamento confirmado com sucesso!"
+msgstr "Payment confirmed!"
+
+#: class-sciflow-ajax-handler.php:513
+msgid "Apresentação confirmada!"
+msgstr "Presentation confirmed!"
+
+#: class-sciflow-ajax-handler.php:525
+msgid "ID do trabalho inválido."
+msgstr "Invalid work ID."
+
+#: class-sciflow-ajax-handler.php:538
+msgid "Coautores só podem ser editados para trabalhos aprovados."
+msgstr "Co-authors can only be edited for approved works."
+
+#: class-sciflow-ajax-handler.php:565
+msgid "Coautores atualizados com sucesso!"
+msgstr "Co-authors updated!"
+
+#: class-sciflow-shortcodes.php:63
+msgid "Você precisa estar logado para submeter um trabalho."
+msgstr "You must be signed in to submit a work."
+
+#: class-sciflow-shortcodes.php:65 class-sciflow-shortcodes.php:102 class-sciflow-shortcodes.php:124 class-sciflow-shortcodes.php:198
+msgid "Fazer login"
+msgstr "Sign in"
+
+#: class-sciflow-shortcodes.php:73
+msgid "Você precisa ter uma inscrição paga para submeter um trabalho."
+msgstr "You need a paid registration to submit a work."
+
+#: class-sciflow-shortcodes.php:75
+msgid "Ir para página de inscrição"
+msgstr "Go to the registration page"
+
+#: class-sciflow-shortcodes.php:100
+msgid "Você precisa estar logado para submeter uma palestra."
+msgstr "You must be signed in to submit a talk."
+
+#: class-sciflow-shortcodes.php:107
+msgid "Apenas usuários com o perfil de Palestrante podem acessar esta tela."
+msgstr "Only users with the Speaker role can access this page."
+
+#: class-sciflow-shortcodes.php:122
+msgid "Faça login para acessar seu painel."
+msgstr "Sign in to access your dashboard."
+
+#: class-sciflow-shortcodes.php:142
+msgid "Acesso restrito a revisores."
+msgstr "Access restricted to reviewers."
+
+#: class-sciflow-shortcodes.php:160
+msgid "Acesso restrito a editores."
+msgstr "Access restricted to editors."
+
+#: class-sciflow-shortcodes.php:196
+msgid "Faça login para enviar seu pôster."
+msgstr "Sign in to upload your poster."
+
+#: class-sciflow-pages.php:60
+msgid "Entrar e criar conta pelo site (sem WooCommerce)."
+msgstr "Sign in and create an account on the site (without WooCommerce)."
+
+#: class-sciflow-pages.php:63
+msgid "Inscrição"
+msgstr "Registration"
+
+#: class-sciflow-pages.php:69
+msgid "Página inicial de inscrição (requer o tema SciFlow e WooCommerce)."
+msgstr "Registration home page (requires the SciFlow theme and WooCommerce)."
+
+#: class-sciflow-pages.php:72
+msgid "Submissão de Trabalho"
+msgstr "Submit a work"
+
+#: class-sciflow-pages.php:78
+msgid "Formulário de submissão de resumos."
+msgstr "Abstract submission form."
+
+#: class-sciflow-pages.php:81
+msgid "Meus Trabalhos"
+msgstr "My works"
+
+#: class-sciflow-pages.php:88
+msgid "Painel do autor com a lista dos trabalhos submetidos."
+msgstr "Author dashboard listing the submitted works."
+
+#: class-sciflow-pages.php:91
+msgid "Detalhes do Trabalho"
+msgstr "Work details"
+
+#: class-sciflow-pages.php:97
+msgid "Detalhe do trabalho para autor, revisor e editor (requer o tema SciFlow)."
+msgstr "Work details for author, reviewer and editor (requires the SciFlow theme)."
+
+#: class-sciflow-pages.php:100
+msgid "Painel do Editor"
+msgstr "Editor dashboard"
+
+#: class-sciflow-pages.php:107
+msgid "Painel editorial."
+msgstr "Editorial dashboard."
+
+#: class-sciflow-pages.php:110
+msgid "Painel do Revisor"
+msgstr "Reviewer dashboard"
+
+#: class-sciflow-pages.php:117
+msgid "Painel dos revisores."
+msgstr "Reviewers' dashboard."
+
+#: class-sciflow-pages.php:120
+msgid "Trabalhos Publicados"
+msgstr "Published works"
+
+#: class-sciflow-pages.php:126
+msgid "Lista de trabalhos aprovados para a comissão (requer o tema SciFlow)."
+msgstr "List of approved works for the committee (requires the SciFlow theme)."
+
+#: class-sciflow-pages.php:135
+msgid "Envio do pôster em PDF pelos autores aprovados."
+msgstr "Poster PDF upload by approved authors."
+
+#: class-sciflow-pages.php:145
+msgid "Destino do link de confirmação enviado por e-mail aos autores selecionados."
+msgstr "Destination of the confirmation link emailed to selected authors."
+
+#: class-sciflow-pages.php:148
+msgid "Envio de Palestra"
+msgstr "Talk upload"
+
+#: class-sciflow-pages.php:154
+msgid "Envio do arquivo de palestra pelos palestrantes."
+msgstr "Talk file upload by speakers."
+
+#: class-sciflow-pages.php:157
+msgid "Pôsteres"
+msgstr "Posters"
+
+#: class-sciflow-pages.php:163
+msgid "Galeria pública dos pôsteres aprovados."
+msgstr "Public gallery of approved posters."
+
+#: class-sciflow-pages.php:166
+msgid "Certificados"
+msgstr "Certificates"
+
+#: class-sciflow-pages.php:172
+msgid "Download de certificados."
+msgstr "Certificate download."
+
+#: class-sciflow-pages.php:175
+msgid "Inscrição de Terceiros"
+msgstr "Third-party registration"
+
+#: class-sciflow-pages.php:181
+msgid "Inscrição feita por um \"Inscritor de Terceiros\" com cupom (requer o tema SciFlow e WooCommerce)."
+msgstr "Registration made by a \"Third-party registrar\" with a coupon (requires the SciFlow theme and WooCommerce)."

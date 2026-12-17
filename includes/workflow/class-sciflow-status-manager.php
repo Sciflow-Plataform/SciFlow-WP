@@ -20,7 +20,12 @@ class SciFlow_Status_Manager
      */
     public function get_statuses()
     {
-        return array(
+        /**
+         * Filter the status labels (keys are fixed).
+         *
+         * @param array $statuses status => label
+         */
+        return apply_filters('sciflow_statuses', array(
             'rascunho' => __('Rascunho', 'sciflow-wp'),
             'aguardando_pagamento' => __('Aguardando Pagamento', 'sciflow-wp'),
             'submetido' => __('Submetido', 'sciflow-wp'),
@@ -42,7 +47,7 @@ class SciFlow_Status_Manager
             'confirmado' => __('Confirmado', 'sciflow-wp'),
             // Virtual display-only status (not stored in DB).
             'aguardando_poster' => __('Aguardando Envio do Pôster', 'sciflow-wp'),
-        );
+        ));
     }
 
     /**

@@ -45,8 +45,9 @@ class SciFlow_Review
             return new WP_Error('invalid_status', __('O trabalho não está em fase de avaliação.', 'sciflow-wp'));
         }
 
-        // Validate and save scores.
-        $scores = $this->validate_scores($data['scores'] ?? array());
+        // Validate and save scores (optional when the profile disables them).
+        $use_scores = '1' === (string) SciFlow_Settings::get('review_scores', '1');
+        $scores = $use_scores ? $this->validate_scores($data['scores'] ?? array()) : array();
         if (is_wp_error($scores)) {
             return $scores;
         }
@@ -58,19 +59,31 @@ class SciFlow_Review
         }
 
         $notes = wp_kses_post($data['notes'] ?? '');
+        if (!$use_scores && '' === trim(wp_strip_all_tags($notes))) {
+            return new WP_Error('missing_notes', __('Escreva o parecer para o autor.', 'sciflow-wp'));
+        }
+
+        $modality = sanitize_key($data['modality'] ?? '');
+        $modality = in_array($modality, array('oral', 'poster'), true) ? $modality : '';
+        $confidential = wp_kses_post($data['confidential'] ?? '');
 
         // Save review data.
         update_post_meta($post_id, '_sciflow_scores', $scores);
         update_post_meta($post_id, '_sciflow_reviewer_decision', $decision);
         update_post_meta($post_id, '_sciflow_reviewer_notes', $notes);
+        update_post_meta($post_id, '_sciflow_reviewer_modality', $modality);
+        update_post_meta($post_id, '_sciflow_reviewer_confidential', $confidential);
+        update_post_meta($post_id, '_sciflow_reviewed_at', current_time('mysql'));
 
         // Add to history.
         $editorial = new SciFlow_Editorial($this->status_manager, $this->email);
         $editorial->add_message($post_id, 'revisor', $notes);
 
         // Calculate and store ranking score.
-        $ranking_score = $this->calculate_average($scores);
-        update_post_meta($post_id, '_sciflow_ranking_score', $ranking_score);
+        if ($scores) {
+            $ranking_score = $this->calculate_average($scores);
+            update_post_meta($post_id, '_sciflow_ranking_score', $ranking_score);
+        }
 
         // Transition to aguardando_decisao if in evaluation or newly resubmitted phase.
         if (in_array($current, array('em_avaliacao', 'submetido'), true)) {

@@ -37,7 +37,7 @@ $brand = SciFlow_Branding::email();
     <?php endif; ?>
 
     <p style="margin-top:30px;">
-        <a href="<?php echo esc_url($link); ?>" style="display:inline-block;padding:12px 24px;background-color:<?php echo esc_attr($brand['primary']); ?>;color:#fff;text-decoration:none;border-radius:5px;font-weight:bold;">Acessar o Trabalho</a>
+        <a href="<?php echo esc_url($link); ?>" style="display:inline-block;padding:12px 24px;background-color:<?php echo esc_attr($brand['primary']); ?>;color:#fff;text-decoration:none;border-radius:5px;font-weight:bold;"><?php esc_html_e('Acessar o Trabalho', 'sciflow-wp'); ?></a>
     </p>
     
     <p style="margin-top:40px;font-size:12px;color:#999;border-top:1px solid #ddd;padding-top:10px;">

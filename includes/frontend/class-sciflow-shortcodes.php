@@ -36,6 +36,7 @@ class SciFlow_Shortcodes
         $this->woocommerce = $woocommerce;
 
         add_shortcode('sciflow_submission_form', array($this, 'submission_form'));
+        add_shortcode('sciflow_account', array($this, 'account_form'));
         add_shortcode('sciflow_speaker_form', array($this, 'speaker_form'));
         add_shortcode('sciflow_author_dashboard', array($this, 'author_dashboard'));
         add_shortcode('sciflow_reviewer_panel', array($this, 'reviewer_panel'));
@@ -55,9 +56,12 @@ class SciFlow_Shortcodes
     public function submission_form($atts)
     {
         if (!is_user_logged_in()) {
+            $login_url = SciFlow_Pages::exists('account')
+                ? add_query_arg('redirect_to', rawurlencode(get_permalink()), SciFlow_Pages::url('account'))
+                : wp_login_url(get_permalink());
             return '<div class="sciflow-notice sciflow-notice--warning">'
                 . __('Você precisa estar logado para submeter um trabalho.', 'sciflow-wp')
-                . ' <a href="' . esc_url(wp_login_url(get_permalink())) . '">'
+                . ' <a href="' . esc_url($login_url) . '">'
                 . __('Fazer login', 'sciflow-wp') . '</a></div>';
         }
 
@@ -72,7 +76,17 @@ class SciFlow_Shortcodes
         }
 
         ob_start();
-        include SCIFLOW_PATH . 'public/templates/submission-form.php';
+        include SCIFLOW_PATH . (SciFlow_Profile::is_structured() ? 'public/templates/submission-form-structured.php' : 'public/templates/submission-form.php');
+        return ob_get_clean();
+    }
+
+    /**
+     * [sciflow_account] — sign in / sign up.
+     */
+    public function account_form($atts)
+    {
+        ob_start();
+        include SCIFLOW_PATH . 'public/templates/account-form.php';
         return ob_get_clean();
     }
 

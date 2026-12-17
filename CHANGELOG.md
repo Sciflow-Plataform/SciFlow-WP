@@ -1,5 +1,34 @@
 # Changelog
 
+## 1.3.1 — 2026-11-10
+### Correções
+- **Troca de idioma em sites com cache de página** (WP Super Cache, W3 Total Cache, WP Rocket, LiteSpeed): com a interface trilíngue ligada, as páginas públicas pedem para não ser guardadas em cache (`DONOTCACHEPAGE` e cabeçalhos *no-cache*), e o redirecionamento do seletor PT · ES · EN não é mais reaproveitado pelo navegador. Antes, a página em cache saía sempre no idioma de quem a gerou primeiro, e os formulários de login e cadastro podiam ficar com o código de segurança vencido. Depois de atualizar, esvazie o cache uma vez.
+
+## 1.3.0 — 2026-11-02
+Perfil de submissão configurável, interface trilíngue e cadastro sem WooCommerce. Feito para o III Congresso Mundial Pasión Pasifloras 2027; **todas as novidades são opcionais** e os padrões mantêm o comportamento do Enfrute/Semco (os 91 testes de integração continuam passando).
+### Novidades
+- **Submissão, avaliação e idiomas** (nova aba das Configurações) e botão **Aplicar perfil: Pasión Pasifloras**.
+- **Resumo estruturado** (`abstract_mode = structured`): introdução, metodologia, resultados e conclusões em editores separados, com contador por seção e total; limites de caracteres configuráveis (sem contar título, autores e palavras-chave); pré-visualização antes do envio; rascunho; reenvio após correções.
+- **Autores**: até `max_authors` autores ordenáveis, cada um com afiliação institucional e país; apresentador marcado na lista.
+- **Limite por primeiro autor** (`submission_limit_mode = first_author`), contado pelo e-mail do primeiro autor; rascunhos não contam.
+- **Áreas temáticas** configuráveis, com tradução por linha (`Português | Español | English`).
+- **Modalidade**: o autor indica oral ou pôster; o revisor recomenda; a editora define a modalidade final.
+- **Rodadas de correção** limitadas (`max_correction_rounds`); a editora não consegue pedir uma segunda rodada.
+- **Validação da avaliação**: notas por critério opcionais (`review_scores`); comentário confidencial do revisor para a editora; a mensagem ao autor vem pré-preenchida com o parecer e é editada pela editora.
+- **Habilitação manual** (`manual_enablement`): a editora marca os autores inscritos no congresso; trabalho aceito com pelo menos um inscrito entra no programa final.
+- **Idiomas dos revisores**, cadastro de revisores pela editora no front-end (convite por e-mail para definir a senha) e redistribuição do trabalho a outro revisor.
+- **Exportação CSV** (todos os resumos / programa final) a partir do painel do front-end.
+- **Interface em português, espanhol e inglês** (`multilingual`): seletor `?lang=pt|es|en`, cookie, idioma do navegador como padrão e escolha salva no perfil (`sciflow_locale`, separada do idioma do wp-admin; no login, o idioma do perfil prevalece sobre o do navegador compartilhado). E-mails compostos no idioma de cada destinatário. Traduções em `languages/` (editáveis no Poedit).
+- **Cadastro e login pelo site** (`frontend_registration`), sem WooCommerce: shortcode `[sciflow_account]` e página "Entrar".
+- **Aprovação de cadastros** (`account_approval = manual`): só cadastros aprovados submetem (ex.: associados ativos). Novos cadastros ficam "aguardando aprovação" e são liberados em **SciFlow → Cadastros** ou na aba Cadastros do painel da editora; e-mails da **lista de associados** (colada da planilha) são aprovados automaticamente. E-mails de cadastro recebido, aprovado, recusado e aviso aos aprovadores. Filtro `sciflow_account_is_member` para integrar com o sistema da associação.
+- Comunicação somente com quem submeteu (`notify_submitter_only`).
+- Etapa de pôster opcional (`poster_workflow`): sem ela, "Aprovado" passa a "Aceito" e não há pedido de pôster.
+- Filtros para temas: `sciflow_statuses`, `sciflow_page_definitions`, `sciflow_redirect_home`.
+### Correções
+- Pareceres do revisor e da editora não ganham mais barras invertidas antes de aspas.
+- Editores conseguem baixar exportações pelo `admin-post.php` sem serem redirecionados ao painel.
+- E-mail de status para a editora traduzível ("Acessar o Trabalho").
+
 ## 1.2.2 — 2026-10-30
 ### Melhorias
 - Certificados dentro da área do participante: nova aba **Minha conta → Certificados** (`/minha-conta/certificados/`), com a lista e os downloads. O painel do Minha conta avisa quantos certificados a pessoa tem.

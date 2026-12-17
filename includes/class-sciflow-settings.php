@@ -143,6 +143,30 @@ class SciFlow_Settings
             'poster_max_mb'  => 5,
             'speaker_max_mb' => 50,
 
+            // Perfil de submissão (1.3.0). Os padrões preservam o comportamento original.
+            'abstract_mode'         => 'single', // single | structured
+            'abstract_min_chars'    => 3000,
+            'abstract_max_chars'    => 4000,
+            'title_max_chars'       => 180,
+            'max_authors'           => 6,
+            'submission_limit'      => 2,
+            'submission_limit_mode' => 'submitter', // submitter | first_author
+            'thematic_areas'        => '',
+            'modality_enabled'      => '0',
+            'review_scores'         => '1',
+            'max_correction_rounds' => 0, // 0 = sem limite
+            'poster_workflow'       => '1',
+            'notify_submitter_only' => '0',
+            'manual_enablement'     => '0',
+            'reviewer_languages'    => '0',
+
+            // Idiomas e conta.
+            'multilingual'          => '0',
+            'default_language'      => '',
+            'frontend_registration' => '0',
+            'account_approval'      => 'open', // open | manual
+            'approved_emails'       => '',
+
             // Ciclo de vida.
             'delete_data_on_uninstall' => '0',
         );
@@ -296,7 +320,11 @@ class SciFlow_Settings
             }
         }
 
-        $bool_keys = array('event_enfrute_enabled', 'event_semco_enabled', 'require_paid_registration', 'delete_data_on_uninstall');
+        $bool_keys = array(
+            'event_enfrute_enabled', 'event_semco_enabled', 'require_paid_registration', 'delete_data_on_uninstall',
+            'modality_enabled', 'review_scores', 'poster_workflow', 'notify_submitter_only', 'manual_enablement',
+            'reviewer_languages', 'multilingual', 'frontend_registration',
+        );
         // Checkboxes are only evaluated when their form section was rendered.
         if (!empty($input['_sections']) && is_array($input['_sections'])) {
             $sections = array_map('sanitize_key', $input['_sections']);
@@ -305,6 +333,14 @@ class SciFlow_Settings
                 'event_semco_enabled'       => 'eventos',
                 'require_paid_registration' => 'inscricao',
                 'delete_data_on_uninstall'  => 'avancado',
+                'modality_enabled'          => 'submissao',
+                'review_scores'             => 'submissao',
+                'poster_workflow'           => 'submissao',
+                'notify_submitter_only'     => 'submissao',
+                'manual_enablement'         => 'submissao',
+                'reviewer_languages'        => 'submissao',
+                'multilingual'              => 'submissao',
+                'frontend_registration'     => 'submissao',
             );
             foreach ($bool_keys as $key) {
                 if (in_array($bool_sections[$key], $sections, true)) {
@@ -390,11 +426,46 @@ class SciFlow_Settings
             'certificate_rate_limit' => array(1, 1000),
             'poster_max_mb'          => array(1, 100),
             'speaker_max_mb'         => array(1, 200),
+            'abstract_min_chars'     => array(0, 20000),
+            'abstract_max_chars'     => array(100, 20000),
+            'title_max_chars'        => array(50, 500),
+            'max_authors'            => array(1, 30),
+            'submission_limit'       => array(0, 50),
+            'max_correction_rounds'  => array(0, 10),
         );
         foreach ($int_keys as $key => $range) {
             if (array_key_exists($key, $input)) {
                 $clean[$key] = min($range[1], max($range[0], absint($input[$key])));
             }
+        }
+        if (isset($clean['abstract_min_chars'], $clean['abstract_max_chars']) && (int) $clean['abstract_min_chars'] > (int) $clean['abstract_max_chars']) {
+            $clean['abstract_min_chars'] = $clean['abstract_max_chars'];
+        }
+
+        $enum_keys = array(
+            'abstract_mode'         => array('single', 'structured'),
+            'submission_limit_mode' => array('submitter', 'first_author'),
+            'default_language'      => array('', 'pt_BR', 'es_ES', 'en_US'),
+            'account_approval'      => array('open', 'manual'),
+        );
+        foreach ($enum_keys as $key => $allowed) {
+            if (array_key_exists($key, $input)) {
+                $value = sanitize_text_field(wp_unslash($input[$key]));
+                $clean[$key] = in_array($value, $allowed, true) ? $value : $allowed[0];
+            }
+        }
+
+        if (array_key_exists('approved_emails', $input)) {
+            preg_match_all('/[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}/', (string) wp_unslash($input['approved_emails']), $sf_m);
+            $clean['approved_emails'] = implode("\n", array_values(array_unique(array_map('strtolower', $sf_m[0]))));
+        }
+
+        if (array_key_exists('thematic_areas', $input)) {
+            $lines = preg_split('/\r\n|\r|\n/', (string) wp_unslash($input['thematic_areas']));
+            $lines = array_filter(array_map(function ($line) {
+                return trim(sanitize_text_field($line));
+            }, $lines), 'strlen');
+            $clean['thematic_areas'] = implode("\n", $lines);
         }
 
         if (isset($input['ranking_weights']) && is_array($input['ranking_weights'])) {
