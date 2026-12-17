@@ -91,6 +91,10 @@ class SciFlow_Redirection
             if ($this->woocommerce && $this->woocommerce->has_paid_registration($user->ID)) {
                 return SciFlow_Pages::url('author_dashboard');
             }
+            // Without paid registration (manual enablement), authors go straight to their works.
+            if ('1' !== (string) SciFlow_Settings::get('require_paid_registration', '1')) {
+                return SciFlow_Pages::url('author_dashboard');
+            }
         }
 
         return false;
@@ -106,6 +110,16 @@ class SciFlow_Redirection
         }
 
         if (!is_user_logged_in()) {
+            return;
+        }
+
+        /**
+         * Whether logged-in users are sent from the home page to their panel.
+         * Themes with an informative home page (call for abstracts) return false.
+         *
+         * @param bool $redirect
+         */
+        if (!apply_filters('sciflow_redirect_home', true)) {
             return;
         }
 
@@ -142,6 +156,10 @@ class SciFlow_Redirection
     public function redirect_admin()
     {
         if (!is_admin() || (defined('DOING_AJAX') && DOING_AJAX)) {
+            return;
+        }
+        // admin-post.php serves front-end actions (e.g. CSV exports of the editor panel).
+        if (isset($GLOBALS['pagenow']) && 'admin-post.php' === $GLOBALS['pagenow']) {
             return;
         }
 

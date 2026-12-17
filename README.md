@@ -13,6 +13,7 @@ Foi criado para o Enfrute/Semco e generalizado na versão 1.1.0: nomes de evento
 - Exportações CSV/XLS/JSON (protegidas contra injeção de fórmulas), importação JSON, e-mail em massa.
 - Certificados por e-mail, com acesso configurável e limite de tentativas.
 - **Diagnóstico de prontidão** e assistente de configuração inicial.
+- **1.3:** perfil de submissão configurável (resumo estruturado, limite por primeiro autor, áreas temáticas, modalidade oral/pôster, rodada única de correções, habilitação manual de autores inscritos, idiomas dos revisores), interface em **português, espanhol e inglês** e cadastro/login pelo site sem WooCommerce. Veja a aba **Configurações → Submissão e idiomas**.
 
 ## Arquitetura
 Plugin (regras, dados, segurança) + tema opcional [Inscrição Enfrute](https://github.com/guisfons/enfrute-inscricao) (apresentação). Detalhes em [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).

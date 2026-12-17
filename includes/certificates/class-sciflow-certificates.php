@@ -107,7 +107,7 @@ class SciFlow_Certificates
     {
         return array(
             'participacao'          => __('Participação', 'sciflow-wp'),
-            'poster'                => __('Pôster', 'sciflow-wp'),
+            'poster'                => __('Apresentação de Pôster', 'sciflow-wp'),
             'apresentacao'          => __('Apresentação', 'sciflow-wp'),
             'apresentacao-oral'     => __('Apresentação oral', 'sciflow-wp'),
             'palestrante'           => __('Palestrante', 'sciflow-wp'),
@@ -180,7 +180,7 @@ class SciFlow_Certificates
             }
         }
 
-        // Number repeated types ("Pôster 1", "Pôster 2").
+        // Number repeated types ("Apresentação de Pôster 1", "Apresentação de Pôster 2").
         $counts = array_count_values(wp_list_pluck($found, 'type'));
         $seen = array();
         foreach ($found as &$item) {

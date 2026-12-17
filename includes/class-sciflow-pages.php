@@ -49,7 +49,16 @@ class SciFlow_Pages
      */
     public static function definitions()
     {
-        return array(
+        $definitions = array(
+            'account' => array(
+                'title' => __('Entrar', 'sciflow-wp'),
+                'template' => 'page-templates/template-account.php',
+                'provider' => 'theme',
+                'shortcode' => '[sciflow_account]',
+                'legacy' => '/entrar',
+                'required' => false,
+                'description' => __('Entrar e criar conta pelo site (sem WooCommerce).', 'sciflow-wp'),
+            ),
             'registration_home' => array(
                 'title' => __('Inscrição', 'sciflow-wp'),
                 'template' => 'page-templates/template-home-inscription.php',
@@ -172,6 +181,20 @@ class SciFlow_Pages
                 'description' => __('Inscrição feita por um "Inscritor de Terceiros" com cupom (requer o tema SciFlow e WooCommerce).', 'sciflow-wp'),
             ),
         );
+
+        if (!SciFlow_Profile::flag('frontend_registration')) {
+            unset($definitions['account']);
+        }
+        if (!SciFlow_Profile::poster_workflow()) {
+            $definitions['poster_upload']['required'] = false;
+        }
+
+        /**
+         * Filter the page roles (themes may drop the ones they do not use).
+         *
+         * @param array $definitions
+         */
+        return apply_filters('sciflow_page_definitions', $definitions);
     }
 
     /**

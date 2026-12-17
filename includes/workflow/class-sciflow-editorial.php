@@ -29,7 +29,9 @@ class SciFlow_Editorial
         }
 
         $current = $this->status_manager->get_status($post_id);
-        if (!in_array($current, array('submetido', 'apto_revisao'), true)) {
+        // Reassignment while the evaluation is pending (e.g. the reviewer is unavailable).
+        $reassign = 'em_avaliacao' === $current;
+        if (!$reassign && !in_array($current, array('submetido', 'apto_revisao'), true)) {
             return new WP_Error('invalid_status', __('O trabalho precisa estar com status "Submetido" ou "Apto para Revisão".', 'sciflow-wp'));
         }
 
@@ -51,7 +53,18 @@ class SciFlow_Editorial
             return new WP_Error('invalid_reviewer', __('O autor do trabalho não pode ser atribuído como revisor de seu próprio trabalho.', 'sciflow-wp'));
         }
 
+        if ($reassign) {
+            if ((int) get_post_meta($post_id, '_sciflow_reviewer_id', true) === (int) $reviewer_id) {
+                return new WP_Error('same_reviewer', __('Este revisor já está designado.', 'sciflow-wp'));
+            }
+            update_post_meta($post_id, '_sciflow_reviewer_id', $reviewer_id);
+            $this->add_message($post_id, 'editor', __('O trabalho foi redistribuído para outro revisor.', 'sciflow-wp'));
+            $this->email->send_assigned_reviewer($post_id, $reviewer_id);
+            return true;
+        }
+
         update_post_meta($post_id, '_sciflow_reviewer_id', $reviewer_id);
+        update_post_meta($post_id, '_sciflow_assigned_at', current_time('mysql'));
         $result = $this->status_manager->transition($post_id, 'em_avaliacao');
 
         if (!is_wp_error($result)) {
@@ -67,7 +80,7 @@ class SciFlow_Editorial
      *
      * @param string $decision 'approve', 'reject', or 'return_to_author'.
      */
-    public function make_decision($post_id, $decision, $notes = '')
+    public function make_decision($post_id, $decision, $notes = '', $args = array())
     {
         if (!SciFlow_Security::can_manage_submission($post_id)) {
             return new WP_Error('unauthorized', __('Permissão insuficiente.', 'sciflow-wp'));
@@ -79,6 +92,11 @@ class SciFlow_Editorial
         $current = $this->status_manager->get_status($post_id);
         if (!in_array($current, array('aguardando_decisao', 'submetido_com_revisao', 'submetido'), true)) {
             return new WP_Error('invalid_status', __('O trabalho precisa estar submetido ou aguardando decisão para receber um parecer editorial.', 'sciflow-wp'));
+        }
+
+        // Limited correction rounds (e.g. a single round).
+        if ('return_to_author' === $decision && !SciFlow_Profile::can_request_corrections($post_id)) {
+            return new WP_Error('max_rounds', __('Este trabalho já passou pela rodada de correções permitida. Decida entre aceitar ou rejeitar.', 'sciflow-wp'));
         }
 
         if (!empty($notes)) {
@@ -107,13 +125,22 @@ class SciFlow_Editorial
         $result = $this->status_manager->transition($post_id, $new_status);
 
         if (!is_wp_error($result)) {
+            update_post_meta($post_id, '_sciflow_decided_at', current_time('mysql'));
+            if ('return_to_author' === $decision) {
+                $rounds = (int) get_post_meta($post_id, '_sciflow_correction_rounds', true);
+                update_post_meta($post_id, '_sciflow_correction_rounds', $rounds + 1);
+            }
+            if ('approve' === $decision && !empty($args['modality']) && in_array($args['modality'], array('oral', 'poster'), true)) {
+                update_post_meta($post_id, '_sciflow_modality_final', $args['modality']);
+            }
+
             $this->email->send_editorial_decision($post_id, $decision, $notes);
 
             if ($decision === 'return_to_reviewer') {
                 $this->email->send_returned_to_reviewer($post_id);
             }
 
-            if ($decision === 'approve') {
+            if ($decision === 'approve' && SciFlow_Profile::poster_workflow()) {
                 $this->email->send_poster_request($post_id);
             }
         }

@@ -6,10 +6,18 @@ if (!defined('ABSPATH'))
     exit;
 $brand = SciFlow_Branding::email();
 
-$is_poster_decision = in_array($decision_label ?? '', array('Pôster Aprovado', 'Pôster Reprovado', 'Pôster Necessita Correção'), true);
+$decision_key = isset($decision) ? (string) $decision : '';
+$is_poster_decision = $decision_key
+    ? in_array($decision_key, array('approve_poster', 'reject_poster', 'request_new_poster'), true)
+    : in_array($decision_label ?? '', array('Pôster Aprovado', 'Pôster Reprovado', 'Pôster Necessita Correção'), true);
 
 $color = $brand['primary']; // brand colour; semantic colours below
-if (!empty($decision_label)) {
+if ($decision_key) {
+    if (in_array($decision_key, array('reject', 'reject_poster'), true))
+        $color = '#c0392b';
+    elseif (in_array($decision_key, array('return_to_author', 'approved_with_considerations', 'request_new_poster'), true))
+        $color = '#e67e22';
+} elseif (!empty($decision_label)) {
     if (strpos($decision_label, 'Reprovado') !== false)
         $color = '#c0392b';
     elseif (strpos($decision_label, 'Devolvido') !== false || strpos($decision_label, 'Correção') !== false || strpos($decision_label, 'Alterações') !== false)
